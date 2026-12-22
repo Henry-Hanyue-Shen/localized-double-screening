@@ -1,0 +1,322 @@
+item,rule,digits,expected,source
+p2.n32.n,exact,0,32,Table 2
+p2.n32.E_star,sci,2,9.69e-5,Table 2
+p2.n32.B2.width,sci,2,2.64e-4,Table 2
+p2.n32.SD.width,sci,2,1.85e-4,Table 2
+p2.n32.ratio_B2_DS,fixed,1,1.4,Table 2
+p2.n32.BNB_1e-06.width,sci,2,6.57e-6,Table 2
+p2.n32.BNB_1e-08.width,sci,2,6.54e-6,Table 2
+p2.n32.active_fit,exact,0,4,Table 2
+p2.n32.active_source,exact,0,12,Table 2
+p2.n64.n,exact,0,64,Table 2
+p2.n64.E_star,sci,2,4.56e-6,Table 2
+p2.n64.B2.width,sci,2,2.37e-5,Table 2
+p2.n64.SD.width,sci,2,8.56e-6,Table 2
+p2.n64.ratio_B2_DS,fixed,1,2.8,Table 2
+p2.n64.BNB_1e-06.width,sci,2,1.38e-7,Table 2
+p2.n64.BNB_1e-08.width,sci,2,1.02e-7,Table 2
+p2.n64.active_fit,exact,0,6,Table 2
+p2.n64.active_source,exact,0,6,Table 2
+p2.n128.n,exact,0,128,Table 2
+p2.n128.E_star,sci,2,4.61e-7,Table 2
+p2.n128.B2.width,sci,2,2.59e-6,Table 2
+p2.n128.SD.width,sci,2,4.63e-7,Table 2
+p2.n128.ratio_B2_DS,fixed,1,5.6,Table 2
+p2.n128.BNB_1e-06.width,sci,2,2.60e-8,Table 2
+p2.n128.BNB_1e-08.width,sci,2,1.90e-9,Table 2
+p2.n128.active_fit,exact,0,4,Table 2
+p2.n128.active_source,exact,0,4,Table 2
+p2.n256.n,exact,0,256,Table 2
+p2.n256.E_star,sci,2,2.07e-8,Table 2
+p2.n256.B2.width,sci,2,3.12e-7,Table 2
+p2.n256.SD.width,sci,2,3.12e-8,Table 2
+p2.n256.ratio_B2_DS,fixed,1,10.0,Table 2
+p2.n256.BNB_1e-06.width,sci,2,2.50e-8,Table 2
+p2.n256.BNB_1e-08.width,sci,2,3.47e-10,Table 2
+p2.n256.active_fit,exact,0,5,Table 2
+p2.n256.active_source,exact,0,3,Table 2
+p2.n512.n,exact,0,512,Table 2
+p2.n512.E_star,sci,2,1.43e-9,Table 2
+p2.n512.B2.width,sci,2,3.87e-8,Table 2
+p2.n512.SD.width,sci,2,1.85e-9,Table 2
+p2.n512.ratio_B2_DS,fixed,1,20.9,Table 2
+p2.n512.BNB_1e-06.width,sci,2,2.49e-8,Table 2
+p2.n512.BNB_1e-08.width,sci,2,3.19e-10,Table 2
+p2.n512.active_fit,exact,0,5,Table 2
+p2.n512.active_source,exact,0,2,Table 2
+p3.n32.n,exact,0,32,Table 2
+p3.n32.E_star,sci,2,1.55e-4,Table 2
+p3.n32.B2.width,sci,2,2.78e-4,Table 2
+p3.n32.SD.width,sci,2,1.32e-4,Table 2
+p3.n32.ratio_B2_DS,fixed,1,2.1,Table 2
+p3.n32.BNB_1e-06.width,sci,2,6.57e-6,Table 2
+p3.n32.BNB_1e-08.width,sci,2,6.54e-6,Table 2
+p3.n32.active_fit,exact,0,4,Table 2
+p3.n32.active_source,exact,0,4,Table 2
+p3.n64.n,exact,0,64,Table 2
+p3.n64.E_star,sci,2,1.10e-5,Table 2
+p3.n64.B2.width,sci,2,1.84e-5,Table 2
+p3.n64.SD.width,sci,2,3.33e-6,Table 2
+p3.n64.ratio_B2_DS,fixed,1,5.5,Table 2
+p3.n64.BNB_1e-06.width,sci,2,1.22e-7,Table 2
+p3.n64.BNB_1e-08.width,sci,2,1.03e-7,Table 2
+p3.n64.active_fit,exact,0,6,Table 2
+p3.n64.active_source,exact,0,3,Table 2
+p3.n128.n,exact,0,128,Table 2
+p3.n128.E_star,sci,2,6.42e-7,Table 2
+p3.n128.B2.width,sci,2,1.16e-6,Table 2
+p3.n128.SD.width,sci,2,1.18e-7,Table 2
+p3.n128.ratio_B2_DS,fixed,1,9.8,Table 2
+p3.n128.BNB_1e-06.width,sci,2,2.28e-8,Table 2
+p3.n128.BNB_1e-08.width,sci,2,1.94e-9,Table 2
+p3.n128.active_fit,exact,0,4,Table 2
+p3.n128.active_source,exact,0,4,Table 2
+p3.n256.n,exact,0,256,Table 2
+p3.n256.E_star,sci,2,4.30e-8,Table 2
+p3.n256.B2.width,sci,2,7.25e-8,Table 2
+p3.n256.SD.width,sci,2,6.23e-9,Table 2
+p3.n256.ratio_B2_DS,fixed,1,11.6,Table 2
+p3.n256.BNB_1e-06.width,sci,2,2.10e-8,Table 2
+p3.n256.BNB_1e-08.width,sci,2,5.03e-10,Table 2
+p3.n256.active_fit,exact,0,4,Table 2
+p3.n256.active_source,exact,0,2,Table 2
+p3.n512.n,exact,0,512,Table 2
+p3.n512.E_star,sci,2,2.65e-9,Table 2
+p3.n512.B2.width,sci,2,4.54e-9,Table 2
+p3.n512.SD.width,sci,2,3.80e-10,Table 2
+p3.n512.ratio_B2_DS,fixed,1,11.9,Table 2
+p3.n512.BNB_1e-06.width,sci,2,2.10e-8,Table 2
+p3.n512.BNB_1e-08.width,sci,2,4.98e-10,Table 2
+p3.n512.active_fit,exact,0,4,Table 2
+p3.n512.active_source,exact,0,2,Table 2
+summary.B2.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.B2.narrower_than_B2,exact,0,0,Online Resource 1: B&B and hybrid enclosure table
+summary.B2.median_dw_pct,fixed,2,0.00,Online Resource 1: B&B and hybrid enclosure table
+summary.B2.median_dw512_pct,fixed,2,0.00,Online Resource 1: B&B and hybrid enclosure table
+summary.B2.median_w_over_E,fixed,2,2.26,Online Resource 1: B&B and hybrid enclosure table
+summary.B2.median_B_over_E,fixed,2,1.32,Online Resource 1: B&B and hybrid enclosure table
+summary.B2.B_over_E_le_10,exact,0,9,Online Resource 1: B&B and hybrid enclosure table
+summary.SD.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.SD.narrower_than_B2,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.SD.median_dw_pct,fixed,2,85.97,Online Resource 1: B&B and hybrid enclosure table
+summary.SD.median_dw512_pct,fixed,2,93.42,Online Resource 1: B&B and hybrid enclosure table
+summary.SD.median_w_over_E,fixed,2,0.93,Online Resource 1: B&B and hybrid enclosure table
+summary.SD.median_B_over_E,fixed,2,1.18,Online Resource 1: B&B and hybrid enclosure table
+summary.SD.B_over_E_le_10,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-02.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-02.narrower_than_B2,exact,0,2,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-02.median_dw_pct,fixed,2,-5490.83,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-02.median_dw512_pct,fixed,2,-92267.01,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-02.median_w_over_E,fixed,2,185.07,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-02.median_B_over_E,fixed,2,133.14,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-02.B_over_E_le_10,exact,0,2,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-02.DS_narrower_at_512,exact,0,2,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-02.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-02.narrower_than_B2,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-02.median_dw_pct,fixed,2,85.97,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-02.median_dw512_pct,fixed,2,93.42,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-02.median_w_over_E,fixed,2,0.71,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-02.median_B_over_E,fixed,2,1.18,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-02.B_over_E_le_10,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-04.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-04.narrower_than_B2,exact,0,4,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-04.median_dw_pct,fixed,2,-67.69,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-04.median_dw512_pct,fixed,2,-44305.23,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-04.median_w_over_E,fixed,2,5.28,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-04.median_B_over_E,fixed,2,3.03,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-04.B_over_E_le_10,exact,0,6,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-04.DS_narrower_at_512,exact,0,2,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-04.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-04.narrower_than_B2,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-04.median_dw_pct,fixed,2,91.28,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-04.median_dw512_pct,fixed,2,93.42,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-04.median_w_over_E,fixed,2,0.17,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-04.median_B_over_E,fixed,2,1.07,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-04.B_over_E_le_10,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-06.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-06.narrower_than_B2,exact,0,9,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-06.median_dw_pct,fixed,2,97.57,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-06.median_dw512_pct,fixed,2,-163.64,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-06.median_w_over_E,fixed,3,0.062,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-06.median_B_over_E,fixed,2,1.02,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-06.B_over_E_le_10,exact,0,9,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-06.DS_narrower_at_512,exact,0,2,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-06.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-06.narrower_than_B2,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-06.median_dw_pct,fixed,2,97.57,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-06.median_dw512_pct,fixed,2,93.42,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-06.median_w_over_E,fixed,3,0.062,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-06.median_B_over_E,fixed,2,1.02,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-06.B_over_E_le_10,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-08.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-08.narrower_than_B2,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-08.median_dw_pct,fixed,2,99.37,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-08.median_dw512_pct,fixed,2,94.11,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-08.median_w_over_E,fixed,3,0.020,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-08.median_B_over_E,fixed,2,1.01,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-08.B_over_E_le_10,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-08.DS_narrower_at_512,exact,0,1,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-08.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-08.narrower_than_B2,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-08.median_dw_pct,fixed,2,99.37,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-08.median_dw512_pct,fixed,2,95.40,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-08.median_w_over_E,fixed,3,0.020,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-08.median_B_over_E,fixed,2,1.01,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-08.B_over_E_le_10,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-12.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-12.narrower_than_B2,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-12.median_dw_pct,fixed,2,99.90,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-12.median_dw512_pct,fixed,2,99.97,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-12.median_w_over_E,fixed,3,0.003,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-12.median_B_over_E,fixed,2,1.00,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-12.B_over_E_le_10,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNB_1e-12.DS_narrower_at_512,exact,0,0,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-12.coverage,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-12.narrower_than_B2,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-12.median_dw_pct,fixed,2,99.90,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-12.median_dw512_pct,fixed,2,99.97,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-12.median_w_over_E,fixed,3,0.003,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-12.median_B_over_E,fixed,2,1.00,Online Resource 1: B&B and hybrid enclosure table
+summary.BNBcapSD_1e-12.B_over_E_le_10,exact,0,10,Online Resource 1: B&B and hybrid enclosure table
+status.1e-02.both_converged,exact,0,10,Online Resource 1: B&B termination table
+status.1e-02.capped,exact,0,0,Online Resource 1: B&B termination table
+status.1e-02.refined,exact,0,4,Online Resource 1: B&B termination table
+status.1e-02.max_boxes,exact,0,524288,Online Resource 1: B&B termination table
+status.1e-04.both_converged,exact,0,10,Online Resource 1: B&B termination table
+status.1e-04.capped,exact,0,0,Online Resource 1: B&B termination table
+status.1e-04.refined,exact,0,10,Online Resource 1: B&B termination table
+status.1e-04.max_boxes,exact,0,524296,Online Resource 1: B&B termination table
+status.1e-06.both_converged,exact,0,10,Online Resource 1: B&B termination table
+status.1e-06.capped,exact,0,0,Online Resource 1: B&B termination table
+status.1e-06.refined,exact,0,10,Online Resource 1: B&B termination table
+status.1e-06.max_boxes,exact,0,524392,Online Resource 1: B&B termination table
+status.1e-08.both_converged,exact,0,10,Online Resource 1: B&B termination table
+status.1e-08.capped,exact,0,0,Online Resource 1: B&B termination table
+status.1e-08.refined,exact,0,10,Online Resource 1: B&B termination table
+status.1e-08.max_boxes,exact,0,524484,Online Resource 1: B&B termination table
+status.1e-12.both_converged,exact,0,0,Online Resource 1: B&B termination table
+status.1e-12.capped,exact,0,10,Online Resource 1: B&B termination table
+status.1e-12.refined,exact,0,10,Online Resource 1: B&B termination table
+status.1e-12.max_boxes,exact,0,2332140,Online Resource 1: B&B termination table
+p2.rate_DS.n64,fixed,2,4.43,Numerical example or leading screened endpoint formula
+p2.rate_DS.n128,fixed,2,4.21,Numerical example or leading screened endpoint formula
+p2.rate_DS.n256,fixed,2,3.89,Numerical example or leading screened endpoint formula
+p2.rate_DS.n512,fixed,2,4.07,Numerical example or leading screened endpoint formula
+p2.rate_B2.n64,fixed,2,3.48,Numerical example or leading screened endpoint formula
+p2.rate_B2.n128,fixed,2,3.19,Numerical example or leading screened endpoint formula
+p2.rate_B2.n256,fixed,2,3.05,Numerical example or leading screened endpoint formula
+p2.rate_B2.n512,fixed,2,3.01,Numerical example or leading screened endpoint formula
+p2.E_rate_min,fixed,2,3.30,Numerical example or leading screened endpoint formula
+p2.E_rate_max,fixed,2,4.47,Numerical example or leading screened endpoint formula
+summary.SD.median_dw_pct,fixed,1,86.0,Numerical example or leading screened endpoint formula
+summary.SD.median_dw512_pct,fixed,1,93.4,Numerical example or leading screened endpoint formula
+summary.B2.median_B_over_E,fixed,2,1.32,Numerical example or leading screened endpoint formula
+summary.SD.median_B_over_E,fixed,2,1.18,Numerical example or leading screened endpoint formula
+p2.n512.B2.B_over_E,fixed,1,13.6,Numerical example or leading screened endpoint formula
+p2.n512.SD.B_over_E,fixed,2,1.59,Numerical example or leading screened endpoint formula
+Delta_f,fixed,3,0.030,Numerical example or leading screened endpoint formula
+source.S,fixed,0,9514,Numerical example or leading screened endpoint formula
+p3.n512.scaled_DS_lower,fixed,1,163.8,Numerical example or leading screened endpoint formula
+p3.n512.scaled_DS_upper,fixed,1,189.9,Numerical example or leading screened endpoint formula
+source.leading_lower,fixed,1,165.2,Numerical example or leading screened endpoint formula
+source.leading_upper,fixed,1,189.9,Numerical example or leading screened endpoint formula
+configurations,exact,0,10,Numerical example or root comparison
+p2.n512.N,exact,0,262144,Numerical example or root comparison
+p3.B_equal_count,exact,0,5,Numerical example or root comparison
+p2.max_boxes_beyond_6_8,exact,0,316,Numerical example or root comparison
+p2.min_boxes_beyond_6_8,exact,0,104,Numerical example or root comparison
+root_equals_B2,exact,0,10,Numerical example or root comparison
+DS_vs_root_win,exact,0,10,Numerical example or root comparison
+B_vs_root_win,exact,0,4,Numerical example or root comparison
+B_vs_root_tie,exact,0,6,Numerical example or root comparison
+reference_converged,exact,0,10,Numerical example or root comparison
+max_retained_union_bound,le,0,16,Numerical example: at most 16 cells
+status.1e-12.max_boxes,sci,2,2.33e6,Numerical example: maximum boxes
+p2.n512.BNB_1e-06.width,sci,1,2.5e-8,Numerical example: width plateau
+p2.n512.ref_width,le,0,2.8e-14,Numerical example: reference width
+p2.n512.e_lower,out_lower,1e-13,1.4341e-9,Numerical example: outward displayed interval
+p2.n512.e_upper,out_upper,1e-13,1.4342e-9,Numerical example: outward displayed interval
+p2.n512.B2.lower,out_lower,1e-11,-19.13e-9,Numerical example: outward displayed interval
+p2.n512.B2.upper,out_upper,1e-11,19.55e-9,Numerical example: outward displayed interval
+p2.n512.SD.lower,out_lower,1e-13,0.4334e-9,Numerical example: outward displayed interval
+p2.n512.SD.upper,out_upper,1e-13,2.2859e-9,Numerical example: outward displayed interval
+summary.B2.median_w_over_Df,sci,2,6.25e-05,Online Resource 1: enclosure comparison summary
+summary.SD.median_w_over_Df,sci,2,9.69e-06,Online Resource 1: enclosure comparison summary
+summary.BNB_1e-06.median_w_over_Df,sci,2,8.50e-07,Online Resource 1: enclosure comparison summary
+summary.BNBcapSD_1e-06.median_w_over_Df,sci,2,8.14e-07,Online Resource 1: enclosure comparison summary
+summary.BNB_1e-08.median_w_over_Df,sci,2,6.40e-08,Online Resource 1: enclosure comparison summary
+summary.BNBcapSD_1e-08.median_w_over_Df,sci,2,6.40e-08,Online Resource 1: enclosure comparison summary
+summary.BNB_1e-12.median_w_over_Df,sci,2,5.33e-08,Online Resource 1: enclosure comparison summary
+summary.BNBcapSD_1e-12.median_w_over_Df,sci,2,5.33e-08,Online Resource 1: enclosure comparison summary
+source.modes,exact,0,18,Source definition
+source.kappa,exact,0,0.025,Source definition
+source.time,exact,0,0.12,Source definition
+source.mean,exact,0,0.5,Source definition
+source.a,exact,0,-1,Source definition
+source.mobility,exact,0,1,Source definition
+source.amplitude,exact,0,0.001,Source definition
+source.zx,exact,0,0.4,Source definition
+source.zy,exact,0,0.42857142857142855,Source definition
+source.rx_lower_over_L,exact,0,-0.4,Source definition
+source.rx_upper_over_L,exact,0,0.6,Source definition
+source.ry_lower_over_L,exact,0,-0.42857142857142855,Source definition
+source.ry_upper_over_L,exact,0,0.5714285714285714,Source definition
+source.mode1.m,exact,0,1,Online Resource 1: modal spectrum table
+source.mode1.n,exact,0,0,Online Resource 1: modal spectrum table
+source.mode1.w,exact,0,0.8,Online Resource 1: modal spectrum table
+source.mode2.m,exact,0,0,Online Resource 1: modal spectrum table
+source.mode2.n,exact,0,1,Online Resource 1: modal spectrum table
+source.mode2.w,exact,0,0.7,Online Resource 1: modal spectrum table
+source.mode3.m,exact,0,3,Online Resource 1: modal spectrum table
+source.mode3.n,exact,0,3,Online Resource 1: modal spectrum table
+source.mode3.w,exact,0,0.65,Online Resource 1: modal spectrum table
+source.mode4.m,exact,0,3,Online Resource 1: modal spectrum table
+source.mode4.n,exact,0,-3,Online Resource 1: modal spectrum table
+source.mode4.w,exact,0,0.55,Online Resource 1: modal spectrum table
+source.mode5.m,exact,0,4,Online Resource 1: modal spectrum table
+source.mode5.n,exact,0,1,Online Resource 1: modal spectrum table
+source.mode5.w,exact,0,0.8,Online Resource 1: modal spectrum table
+source.mode6.m,exact,0,1,Online Resource 1: modal spectrum table
+source.mode6.n,exact,0,4,Online Resource 1: modal spectrum table
+source.mode6.w,exact,0,0.7,Online Resource 1: modal spectrum table
+source.mode7.m,exact,0,4,Online Resource 1: modal spectrum table
+source.mode7.n,exact,0,-1,Online Resource 1: modal spectrum table
+source.mode7.w,exact,0,0.5,Online Resource 1: modal spectrum table
+source.mode8.m,exact,0,1,Online Resource 1: modal spectrum table
+source.mode8.n,exact,0,-4,Online Resource 1: modal spectrum table
+source.mode8.w,exact,0,0.4,Online Resource 1: modal spectrum table
+source.mode9.m,exact,0,2,Online Resource 1: modal spectrum table
+source.mode9.n,exact,0,4,Online Resource 1: modal spectrum table
+source.mode9.w,exact,0,0.6,Online Resource 1: modal spectrum table
+source.mode10.m,exact,0,4,Online Resource 1: modal spectrum table
+source.mode10.n,exact,0,2,Online Resource 1: modal spectrum table
+source.mode10.w,exact,0,0.45,Online Resource 1: modal spectrum table
+source.mode11.m,exact,0,5,Online Resource 1: modal spectrum table
+source.mode11.n,exact,0,0,Online Resource 1: modal spectrum table
+source.mode11.w,exact,0,0.35,Online Resource 1: modal spectrum table
+source.mode12.m,exact,0,0,Online Resource 1: modal spectrum table
+source.mode12.n,exact,0,5,Online Resource 1: modal spectrum table
+source.mode12.w,exact,0,0.3,Online Resource 1: modal spectrum table
+source.mode13.m,exact,0,5,Online Resource 1: modal spectrum table
+source.mode13.n,exact,0,3,Online Resource 1: modal spectrum table
+source.mode13.w,exact,0,0.25,Online Resource 1: modal spectrum table
+source.mode14.m,exact,0,3,Online Resource 1: modal spectrum table
+source.mode14.n,exact,0,5,Online Resource 1: modal spectrum table
+source.mode14.w,exact,0,0.2,Online Resource 1: modal spectrum table
+source.mode15.m,exact,0,6,Online Resource 1: modal spectrum table
+source.mode15.n,exact,0,-2,Online Resource 1: modal spectrum table
+source.mode15.w,exact,0,0.2,Online Resource 1: modal spectrum table
+source.mode16.m,exact,0,2,Online Resource 1: modal spectrum table
+source.mode16.n,exact,0,6,Online Resource 1: modal spectrum table
+source.mode16.w,exact,0,0.18,Online Resource 1: modal spectrum table
+source.mode17.m,exact,0,7,Online Resource 1: modal spectrum table
+source.mode17.n,exact,0,1,Online Resource 1: modal spectrum table
+source.mode17.w,exact,0,0.2,Online Resource 1: modal spectrum table
+source.mode18.m,exact,0,1,Online Resource 1: modal spectrum table
+source.mode18.n,exact,0,7,Online Resource 1: modal spectrum table
+source.mode18.w,exact,0,0.15,Online Resource 1: modal spectrum table
+hybrid_vs_root_all.1e-02,exact,0,10,Online Resource 1: B&B root bracket
+hybrid_vs_root_all.1e-04,exact,0,10,Online Resource 1: B&B root bracket
+hybrid_vs_root_all.1e-06,exact,0,10,Online Resource 1: B&B root bracket
+hybrid_vs_root_all.1e-08,exact,0,10,Online Resource 1: B&B root bracket
+hybrid_vs_root_all.1e-12,exact,0,10,Online Resource 1: B&B root bracket

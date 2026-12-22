@@ -1,0 +1,1700 @@
+PASS p2.n128.n [exact; archived numerical output] actual=1.28000000000000000e2 expected=128
+PASS p2.n128.p [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n128.scale [absolute; archived numerical output] actual=2.99601714716465350e-2 expected=0.029960171471646535
+PASS p2.n128.active_fit [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p2.n128.active_source [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p2.n128.e_lower [absolute; archived numerical output] actual=4.61193173525137119e-7 expected=4.611931735251664e-07
+PASS p2.n128.e_upper [absolute; archived numerical output] actual=4.61193194727960611e-7 expected=4.611931947279541e-07
+PASS p2.n128.E_star [absolute; archived numerical output] actual=4.61193184126548865e-7 expected=4.6119318412656025e-07
+PASS p2.n128.B2.lower [absolute; archived numerical output] actual=-1.24019027266025337e-6 expected=-1.240190272662657e-06
+PASS p2.n128.B2.upper [absolute; archived numerical output] actual=1.35075026769173301e-6 expected=1.3507502676923325e-06
+PASS p2.n128.B2.width [absolute; archived numerical output] actual=2.59094054035198638e-6 expected=2.5909405403549895e-06
+PASS p2.n128.B2.B [absolute; archived numerical output] actual=1.35075026769173301e-6 expected=1.3507502676923325e-06
+PASS p2.n128.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.SD.lower [absolute; archived numerical output] actual=1.20072210821009275e-7 expected=1.20072210820989e-07
+PASS p2.n128.SD.upper [absolute; archived numerical output] actual=5.83444052537032464e-7 expected=5.83444052537025e-07
+PASS p2.n128.SD.width [absolute; archived numerical output] actual=4.63371841716023216e-7 expected=4.6337184171603603e-07
+PASS p2.n128.SD.B [absolute; archived numerical output] actual=5.83444052537032464e-7 expected=5.83444052537025e-07
+PASS p2.n128.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNB_1e-02.lower [absolute; archived numerical output] actual=-8.65929651886927098e-5 expected=-8.659296518869268e-05
+PASS p2.n128.BNB_1e-02.upper [absolute; archived numerical output] actual=2.78454287824561135e-5 expected=2.7845428782456117e-05
+PASS p2.n128.BNB_1e-02.width [absolute; archived numerical output] actual=1.14438393971148827e-4 expected=0.0001144383939711488
+PASS p2.n128.BNB_1e-02.B [absolute; archived numerical output] actual=8.65929651886927098e-5 expected=8.659296518869268e-05
+PASS p2.n128.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=1.20072210821009275e-7 expected=1.20072210820989e-07
+PASS p2.n128.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=5.83444052537032464e-7 expected=5.83444052537025e-07
+PASS p2.n128.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=4.63371841716023216e-7 expected=4.6337184171603603e-07
+PASS p2.n128.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=5.83444052537032464e-7 expected=5.83444052537025e-07
+PASS p2.n128.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNB_1e-04.lower [absolute; archived numerical output] actual=-1.51148800286665060e-6 expected=-1.5114880028665663e-06
+PASS p2.n128.BNB_1e-04.upper [absolute; archived numerical output] actual=1.54626847901281754e-6 expected=1.5462684790129133e-06
+PASS p2.n128.BNB_1e-04.width [absolute; archived numerical output] actual=3.05775648187946814e-6 expected=3.0577564818794796e-06
+PASS p2.n128.BNB_1e-04.B [absolute; archived numerical output] actual=1.54626847901281754e-6 expected=1.5462684790129133e-06
+PASS p2.n128.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=1.20072210821009275e-7 expected=1.20072210820989e-07
+PASS p2.n128.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=5.83444052537032464e-7 expected=5.83444052537025e-07
+PASS p2.n128.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=4.63371841716023216e-7 expected=4.6337184171603603e-07
+PASS p2.n128.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=5.83444052537032464e-7 expected=5.83444052537025e-07
+PASS p2.n128.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNB_1e-06.lower [absolute; archived numerical output] actual=4.44285648668049015e-7 expected=4.442856486681156e-07
+PASS p2.n128.BNB_1e-06.upper [absolute; archived numerical output] actual=4.70300289604922938e-7 expected=4.703002896050204e-07
+PASS p2.n128.BNB_1e-06.width [absolute; archived numerical output] actual=2.60146409368739230e-8 expected=2.6014640936904787e-08
+PASS p2.n128.BNB_1e-06.B [absolute; archived numerical output] actual=4.70300289604922938e-7 expected=4.703002896050204e-07
+PASS p2.n128.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=4.44285648668049015e-7 expected=4.442856486681156e-07
+PASS p2.n128.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=4.70300289604922938e-7 expected=4.703002896050204e-07
+PASS p2.n128.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=2.60146409368739230e-8 expected=2.6014640936904787e-08
+PASS p2.n128.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=4.70300289604922938e-7 expected=4.703002896050204e-07
+PASS p2.n128.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNB_1e-08.lower [absolute; archived numerical output] actual=4.60250508115116382e-7 expected=4.602505081151781e-07
+PASS p2.n128.BNB_1e-08.upper [absolute; archived numerical output] actual=4.62149914061033222e-7 expected=4.6214991406112904e-07
+PASS p2.n128.BNB_1e-08.width [absolute; archived numerical output] actual=1.89940594591684016e-9 expected=1.8994059459509332e-09
+PASS p2.n128.BNB_1e-08.B [absolute; archived numerical output] actual=4.62149914061033222e-7 expected=4.6214991406112904e-07
+PASS p2.n128.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=4.60250508115116382e-7 expected=4.602505081151781e-07
+PASS p2.n128.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=4.62149914061033222e-7 expected=4.6214991406112904e-07
+PASS p2.n128.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=1.89940594591684016e-9 expected=1.8994059459509332e-09
+PASS p2.n128.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=4.62149914061033222e-7 expected=4.6214991406112904e-07
+PASS p2.n128.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNB_1e-12.lower [absolute; archived numerical output] actual=4.60443870177294076e-7 expected=4.604438701773607e-07
+PASS p2.n128.BNB_1e-12.upper [absolute; archived numerical output] actual=4.62041039939834284e-7 expected=4.6204103993993333e-07
+PASS p2.n128.BNB_1e-12.width [absolute; archived numerical output] actual=1.59716976254020832e-9 expected=1.5971697625726603e-09
+PASS p2.n128.BNB_1e-12.B [absolute; archived numerical output] actual=4.62041039939834284e-7 expected=4.6204103993993333e-07
+PASS p2.n128.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=4.60443870177294076e-7 expected=4.604438701773607e-07
+PASS p2.n128.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=4.62041039939834284e-7 expected=4.6204103993993333e-07
+PASS p2.n128.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=1.59716976254020832e-9 expected=1.5971697625726603e-09
+PASS p2.n128.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=4.62041039939834284e-7 expected=4.6204103993993333e-07
+PASS p2.n128.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n128.boxes_P_1e-02 [exact; archived numerical output] actual=1.63840000000000000e4 expected=16384
+PASS p2.n128.boxes_f_1e-02 [exact; archived numerical output] actual=1.63840000000000000e4 expected=16384
+PASS p2.n128.depth_P_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p2.n128.depth_f_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p2.n128.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n128.boxes_P_1e-04 [exact; archived numerical output] actual=1.64200000000000000e4 expected=16420
+PASS p2.n128.boxes_f_1e-04 [exact; archived numerical output] actual=1.64120000000000000e4 expected=16412
+PASS p2.n128.depth_P_1e-04 [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p2.n128.depth_f_1e-04 [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p2.n128.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n128.boxes_P_1e-06 [exact; archived numerical output] actual=1.64720000000000000e4 expected=16472
+PASS p2.n128.boxes_f_1e-06 [exact; archived numerical output] actual=1.64560000000000000e4 expected=16456
+PASS p2.n128.depth_P_1e-06 [exact; archived numerical output] actual=6.00000000000000000e0 expected=6
+PASS p2.n128.depth_f_1e-06 [exact; archived numerical output] actual=6.00000000000000000e0 expected=6
+PASS p2.n128.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n128.boxes_P_1e-08 [exact; archived numerical output] actual=1.65200000000000000e4 expected=16520
+PASS p2.n128.boxes_f_1e-08 [exact; archived numerical output] actual=1.65000000000000000e4 expected=16500
+PASS p2.n128.depth_P_1e-08 [exact; archived numerical output] actual=1.00000000000000000e1 expected=10
+PASS p2.n128.depth_f_1e-08 [exact; archived numerical output] actual=9.00000000000000000e0 expected=9
+PASS p2.n128.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n128.boxes_P_1e-12 [exact; archived numerical output] actual=1.66200000000000000e4 expected=16620
+PASS p2.n128.boxes_f_1e-12 [exact; archived numerical output] actual=1.78223600000000000e6 expected=1782236
+PASS p2.n128.depth_P_1e-12 [exact; archived numerical output] actual=1.60000000000000000e1 expected=16
+PASS p2.n128.depth_f_1e-12 [exact; archived numerical output] actual=2.40000000000000000e1 expected=24
+PASS p2.n128.status_1e-12 [status; archived numerical output] actual=converged/box_cap expected=converged/box_cap
+PASS p2.n128.epsilon_min [absolute; archived recovery bound] actual=2.66427527615811197e-8 expected=2.664275276158112e-08
+PASS p2.n128.epsilon_max [absolute; archived recovery bound] actual=1.90592501140902297e-7 expected=1.905925011409023e-07
+PASS p3.n128.n [exact; archived numerical output] actual=1.28000000000000000e2 expected=128
+PASS p3.n128.p [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p3.n128.scale [absolute; archived numerical output] actual=2.99601714716465350e-2 expected=0.029960171471646535
+PASS p3.n128.active_fit [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n128.active_source [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n128.e_lower [absolute; archived numerical output] actual=6.41608455657437003e-7 expected=6.416084556576092e-07
+PASS p3.n128.e_upper [absolute; archived numerical output] actual=6.41608472990512972e-7 expected=6.416084729906883e-07
+PASS p3.n128.E_star [absolute; archived numerical output] actual=6.41608464323974987e-7 expected=6.416084643241487e-07
+PASS p3.n128.B2.lower [absolute; archived numerical output] actual=-4.53082072081981437e-7 expected=-4.530820721297137e-07
+PASS p3.n128.B2.upper [absolute; archived numerical output] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.B2.width [absolute; archived numerical output] actual=1.15715683835588474e-6 expected=1.1571568384034499e-06
+PASS p3.n128.B2.B [absolute; archived numerical output] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.SD.lower [absolute; archived numerical output] actual=5.86298587292775838e-7 expected=5.862985872927758e-07
+PASS p3.n128.SD.upper [absolute; archived numerical output] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.SD.width [absolute; archived numerical output] actual=1.17776178981127520e-7 expected=1.1777617898096034e-07
+PASS p3.n128.SD.B [absolute; archived numerical output] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNB_1e-02.lower [absolute; archived numerical output] actual=-5.03754674856276197e-5 expected=-5.037546748562766e-05
+PASS p3.n128.BNB_1e-02.upper [absolute; archived numerical output] actual=2.79038002227058721e-5 expected=2.790380022270573e-05
+PASS p3.n128.BNB_1e-02.width [absolute; archived numerical output] actual=7.82792677083334884e-5 expected=7.82792677083334e-05
+PASS p3.n128.BNB_1e-02.B [absolute; archived numerical output] actual=5.03754674856276197e-5 expected=5.037546748562766e-05
+PASS p3.n128.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=5.86298587292775838e-7 expected=5.862985872927758e-07
+PASS p3.n128.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=1.17776178981127520e-7 expected=1.1777617898096034e-07
+PASS p3.n128.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNB_1e-04.lower [absolute; archived numerical output] actual=-7.72124105081209360e-7 expected=-7.721241050811184e-07
+PASS p3.n128.BNB_1e-04.upper [absolute; archived numerical output] actual=1.74309854632301358e-6 expected=1.7430985463227423e-06
+PASS p3.n128.BNB_1e-04.width [absolute; archived numerical output] actual=2.51522265140422294e-6 expected=2.515222651403861e-06
+PASS p3.n128.BNB_1e-04.B [absolute; archived numerical output] actual=1.74309854632301358e-6 expected=1.7430985463227423e-06
+PASS p3.n128.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=5.86298587292775838e-7 expected=5.862985872927758e-07
+PASS p3.n128.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=1.17776178981127520e-7 expected=1.1777617898096034e-07
+PASS p3.n128.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNB_1e-06.lower [absolute; archived numerical output] actual=6.28334068108172462e-7 expected=6.28334068108278e-07
+PASS p3.n128.BNB_1e-06.upper [absolute; archived numerical output] actual=6.51091353006123916e-7 expected=6.510913530058349e-07
+PASS p3.n128.BNB_1e-06.width [absolute; archived numerical output] actual=2.27572848979514538e-8 expected=2.2757284897556842e-08
+PASS p3.n128.BNB_1e-06.B [absolute; archived numerical output] actual=6.51091353006123916e-7 expected=6.510913530058349e-07
+PASS p3.n128.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=6.28334068108172462e-7 expected=6.28334068108278e-07
+PASS p3.n128.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=6.51091353006123916e-7 expected=6.510913530058349e-07
+PASS p3.n128.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=2.27572848979514538e-8 expected=2.2757284897556842e-08
+PASS p3.n128.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=6.51091353006123916e-7 expected=6.510913530058349e-07
+PASS p3.n128.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNB_1e-08.lower [absolute; archived numerical output] actual=6.40638580682540031e-7 expected=6.406385806826423e-07
+PASS p3.n128.BNB_1e-08.upper [absolute; archived numerical output] actual=6.42576655655480274e-7 expected=6.425766556551928e-07
+PASS p3.n128.BNB_1e-08.width [absolute; archived numerical output] actual=1.93807497294024339e-9 expected=1.9380749725505024e-09
+PASS p3.n128.BNB_1e-08.B [absolute; archived numerical output] actual=6.42576655655480274e-7 expected=6.425766556551928e-07
+PASS p3.n128.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=6.40638580682540031e-7 expected=6.406385806826423e-07
+PASS p3.n128.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=6.42576655655480274e-7 expected=6.425766556551928e-07
+PASS p3.n128.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=1.93807497294024339e-9 expected=1.9380749725505024e-09
+PASS p3.n128.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=6.42576655655480274e-7 expected=6.425766556551928e-07
+PASS p3.n128.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNB_1e-12.lower [absolute; archived numerical output] actual=6.40859137279184153e-7 expected=6.408591372792897e-07
+PASS p3.n128.BNB_1e-12.upper [absolute; archived numerical output] actual=6.42456340509902619e-7 expected=6.4245634050962e-07
+PASS p3.n128.BNB_1e-12.width [absolute; archived numerical output] actual=1.59720323071846669e-9 expected=1.5972032303303138e-09
+PASS p3.n128.BNB_1e-12.B [absolute; archived numerical output] actual=6.42456340509902619e-7 expected=6.4245634050962e-07
+PASS p3.n128.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=6.40859137279184153e-7 expected=6.408591372792897e-07
+PASS p3.n128.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=6.42456340509902619e-7 expected=6.4245634050962e-07
+PASS p3.n128.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=1.59720323071846669e-9 expected=1.5972032303303138e-09
+PASS p3.n128.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=6.42456340509902619e-7 expected=6.4245634050962e-07
+PASS p3.n128.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n128.boxes_P_1e-02 [exact; archived numerical output] actual=1.63840000000000000e4 expected=16384
+PASS p3.n128.boxes_f_1e-02 [exact; archived numerical output] actual=1.63840000000000000e4 expected=16384
+PASS p3.n128.depth_P_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p3.n128.depth_f_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p3.n128.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n128.boxes_P_1e-04 [exact; archived numerical output] actual=1.64160000000000000e4 expected=16416
+PASS p3.n128.boxes_f_1e-04 [exact; archived numerical output] actual=1.64120000000000000e4 expected=16412
+PASS p3.n128.depth_P_1e-04 [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p3.n128.depth_f_1e-04 [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p3.n128.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n128.boxes_P_1e-06 [exact; archived numerical output] actual=1.64600000000000000e4 expected=16460
+PASS p3.n128.boxes_f_1e-06 [exact; archived numerical output] actual=1.64560000000000000e4 expected=16456
+PASS p3.n128.depth_P_1e-06 [exact; archived numerical output] actual=6.00000000000000000e0 expected=6
+PASS p3.n128.depth_f_1e-06 [exact; archived numerical output] actual=6.00000000000000000e0 expected=6
+PASS p3.n128.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n128.boxes_P_1e-08 [exact; archived numerical output] actual=1.65000000000000000e4 expected=16500
+PASS p3.n128.boxes_f_1e-08 [exact; archived numerical output] actual=1.65000000000000000e4 expected=16500
+PASS p3.n128.depth_P_1e-08 [exact; archived numerical output] actual=9.00000000000000000e0 expected=9
+PASS p3.n128.depth_f_1e-08 [exact; archived numerical output] actual=9.00000000000000000e0 expected=9
+PASS p3.n128.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n128.boxes_P_1e-12 [exact; archived numerical output] actual=1.66040000000000000e4 expected=16604
+PASS p3.n128.boxes_f_1e-12 [exact; archived numerical output] actual=1.86506400000000000e6 expected=1865064
+PASS p3.n128.depth_P_1e-12 [exact; archived numerical output] actual=1.70000000000000000e1 expected=17
+PASS p3.n128.depth_f_1e-12 [exact; archived numerical output] actual=2.40000000000000000e1 expected=24
+PASS p3.n128.status_1e-12 [status; archived numerical output] actual=converged/box_cap expected=converged/box_cap
+PASS p3.n128.epsilon_min [absolute; archived recovery bound] actual=2.66427527615811197e-8 expected=2.664275276158112e-08
+PASS p3.n128.epsilon_max [absolute; archived recovery bound] actual=1.90592501140902297e-7 expected=1.905925011409023e-07
+PASS p2.n256.n [exact; archived numerical output] actual=2.56000000000000000e2 expected=256
+PASS p2.n256.p [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n256.scale [absolute; archived numerical output] actual=2.99702514173003087e-2 expected=0.02997025141730031
+PASS p2.n256.active_fit [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p2.n256.active_source [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p2.n256.e_lower [absolute; archived numerical output] actual=2.07485804468481297e-8 expected=2.0748580446856256e-08
+PASS p2.n256.e_upper [absolute; archived numerical output] actual=2.07486085076696338e-8 expected=2.074860850767857e-08
+PASS p2.n256.E_star [absolute; archived numerical output] actual=2.07485944772588834e-8 expected=2.0748594477267413e-08
+PASS p2.n256.B2.lower [absolute; archived numerical output] actual=-1.52803991618365567e-7 expected=-1.528039915880966e-07
+PASS p2.n256.B2.upper [absolute; archived numerical output] actual=1.59553161262152516e-7 expected=1.5955316126286704e-07
+PASS p2.n256.B2.width [absolute; archived numerical output] actual=3.12357152880518083e-7 expected=3.123571528509637e-07
+PASS p2.n256.B2.B [absolute; archived numerical output] actual=1.59553161262152516e-7 expected=1.5955316126286704e-07
+PASS p2.n256.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.SD.lower [absolute; archived numerical output] actual=7.19986495709367420e-9 expected=7.1998649570912026e-09
+PASS p2.n256.SD.upper [absolute; archived numerical output] actual=3.83684470397718994e-8 expected=3.83684470397684e-08
+PASS p2.n256.SD.width [absolute; archived numerical output] actual=3.11685820826782227e-8 expected=3.11685820826772e-08
+PASS p2.n256.SD.B [absolute; archived numerical output] actual=3.83684470397718994e-8 expected=3.83684470397684e-08
+PASS p2.n256.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNB_1e-02.lower [absolute; archived numerical output] actual=-2.79687325817741338e-5 expected=-2.796873258177412e-05
+PASS p2.n256.BNB_1e-02.upper [absolute; archived numerical output] actual=1.61430637963276510e-5 expected=1.6143063796327607e-05
+PASS p2.n256.BNB_1e-02.width [absolute; archived numerical output] actual=4.41117963781017814e-5 expected=4.411179637810173e-05
+PASS p2.n256.BNB_1e-02.B [absolute; archived numerical output] actual=2.79687325817741338e-5 expected=2.796873258177412e-05
+PASS p2.n256.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=7.19986495709367420e-9 expected=7.1998649570912026e-09
+PASS p2.n256.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=3.83684470397718994e-8 expected=3.83684470397684e-08
+PASS p2.n256.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=3.11685820826782227e-8 expected=3.11685820826772e-08
+PASS p2.n256.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=3.83684470397718994e-8 expected=3.83684470397684e-08
+PASS p2.n256.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNB_1e-04.lower [absolute; archived numerical output] actual=-1.94547727254309040e-6 expected=-1.945477272543134e-06
+PASS p2.n256.BNB_1e-04.upper [absolute; archived numerical output] actual=1.11581326185590361e-6 expected=1.1158132618559015e-06
+PASS p2.n256.BNB_1e-04.width [absolute; archived numerical output] actual=3.06129053439899401e-6 expected=3.0612905343990355e-06
+PASS p2.n256.BNB_1e-04.B [absolute; archived numerical output] actual=1.94547727254309040e-6 expected=1.945477272543134e-06
+PASS p2.n256.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=7.19986495709367420e-9 expected=7.1998649570912026e-09
+PASS p2.n256.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=3.83684470397718994e-8 expected=3.83684470397684e-08
+PASS p2.n256.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=3.11685820826782227e-8 expected=3.11685820826772e-08
+PASS p2.n256.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=3.83684470397718994e-8 expected=3.83684470397684e-08
+PASS p2.n256.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNB_1e-06.lower [absolute; archived numerical output] actual=4.20867672733898530e-9 expected=4.208676727307304e-09
+PASS p2.n256.BNB_1e-06.upper [absolute; archived numerical output] actual=2.91588151284821865e-8 expected=2.9158815128466348e-08
+PASS p2.n256.BNB_1e-06.width [absolute; archived numerical output] actual=2.49501384011432028e-8 expected=2.4950138401159045e-08
+PASS p2.n256.BNB_1e-06.B [absolute; archived numerical output] actual=2.91588151284821865e-8 expected=2.9158815128466348e-08
+PASS p2.n256.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=7.19986495709367420e-9 expected=7.1998649570912026e-09
+PASS p2.n256.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=2.91588151284821865e-8 expected=2.9158815128466348e-08
+PASS p2.n256.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=2.19589501713885131e-8 expected=2.1958950171375146e-08
+PASS p2.n256.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=2.91588151284821865e-8 expected=2.9158815128466348e-08
+PASS p2.n256.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNB_1e-08.lower [absolute; archived numerical output] actual=2.05371936254948176e-8 expected=2.0537193625465168e-08
+PASS p2.n256.BNB_1e-08.upper [absolute; archived numerical output] actual=2.08841165483069004e-8 expected=2.088411654829065e-08
+PASS p2.n256.BNB_1e-08.width [absolute; archived numerical output] actual=3.46922922812082856e-10 expected=3.469229228254832e-10
+PASS p2.n256.BNB_1e-08.B [absolute; archived numerical output] actual=2.08841165483069004e-8 expected=2.088411654829065e-08
+PASS p2.n256.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=2.05371936254948176e-8 expected=2.0537193625465168e-08
+PASS p2.n256.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=2.08841165483069004e-8 expected=2.088411654829065e-08
+PASS p2.n256.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=3.46922922812082856e-10 expected=3.469229228254832e-10
+PASS p2.n256.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=2.08841165483069004e-8 expected=2.088411654829065e-08
+PASS p2.n256.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNB_1e-12.lower [absolute; archived numerical output] actual=2.07353813195904899e-8 expected=2.0735381319560026e-08
+PASS p2.n256.BNB_1e-12.upper [absolute; archived numerical output] actual=2.07614090672832262e-8 expected=2.076140906726698e-08
+PASS p2.n256.BNB_1e-12.width [absolute; archived numerical output] actual=2.60277476927362959e-11 expected=2.6027747706953876e-11
+PASS p2.n256.BNB_1e-12.B [absolute; archived numerical output] actual=2.07614090672832262e-8 expected=2.076140906726698e-08
+PASS p2.n256.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=2.07353813195904899e-8 expected=2.0735381319560026e-08
+PASS p2.n256.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=2.07614090672832262e-8 expected=2.076140906726698e-08
+PASS p2.n256.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=2.60277476927362959e-11 expected=2.6027747706953876e-11
+PASS p2.n256.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=2.07614090672832262e-8 expected=2.076140906726698e-08
+PASS p2.n256.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n256.boxes_P_1e-02 [exact; archived numerical output] actual=6.55360000000000000e4 expected=65536
+PASS p2.n256.boxes_f_1e-02 [exact; archived numerical output] actual=6.55360000000000000e4 expected=65536
+PASS p2.n256.depth_P_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p2.n256.depth_f_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p2.n256.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n256.boxes_P_1e-04 [exact; archived numerical output] actual=6.55600000000000000e4 expected=65560
+PASS p2.n256.boxes_f_1e-04 [exact; archived numerical output] actual=6.55440000000000000e4 expected=65544
+PASS p2.n256.depth_P_1e-04 [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n256.depth_f_1e-04 [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n256.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n256.boxes_P_1e-06 [exact; archived numerical output] actual=6.56120000000000000e4 expected=65612
+PASS p2.n256.boxes_f_1e-06 [exact; archived numerical output] actual=6.55920000000000000e4 expected=65592
+PASS p2.n256.depth_P_1e-06 [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p2.n256.depth_f_1e-06 [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p2.n256.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n256.boxes_P_1e-08 [exact; archived numerical output] actual=6.56640000000000000e4 expected=65664
+PASS p2.n256.boxes_f_1e-08 [exact; archived numerical output] actual=6.56360000000000000e4 expected=65636
+PASS p2.n256.depth_P_1e-08 [exact; archived numerical output] actual=9.00000000000000000e0 expected=9
+PASS p2.n256.depth_f_1e-08 [exact; archived numerical output] actual=8.00000000000000000e0 expected=8
+PASS p2.n256.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n256.boxes_P_1e-12 [exact; archived numerical output] actual=6.57480000000000000e4 expected=65748
+PASS p2.n256.boxes_f_1e-12 [exact; archived numerical output] actual=7.46516000000000000e5 expected=746516
+PASS p2.n256.depth_P_1e-12 [exact; archived numerical output] actual=1.50000000000000000e1 expected=15
+PASS p2.n256.depth_f_1e-12 [exact; archived numerical output] actual=2.20000000000000000e1 expected=22
+PASS p2.n256.status_1e-12 [status; archived numerical output] actual=converged/box_cap expected=converged/box_cap
+PASS p2.n256.epsilon_min [absolute; archived recovery bound] actual=4.16324970087796048e-10 expected=4.1632497008779605e-10
+PASS p2.n256.epsilon_max [absolute; archived recovery bound] actual=2.97754002095733182e-9 expected=2.977540020957332e-09
+PASS p3.n256.n [exact; archived numerical output] actual=2.56000000000000000e2 expected=256
+PASS p3.n256.p [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p3.n256.scale [absolute; archived numerical output] actual=2.99702514173003087e-2 expected=0.02997025141730031
+PASS p3.n256.active_fit [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n256.active_source [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p3.n256.e_lower [absolute; archived numerical output] actual=4.30130086395964433e-8 expected=4.301300863959482e-08
+PASS p3.n256.e_upper [absolute; archived numerical output] actual=4.30130369087276517e-8 expected=4.3013036908725217e-08
+PASS p3.n256.E_star [absolute; archived numerical output] actual=4.30130227741620508e-8 expected=4.301302277416002e-08
+PASS p3.n256.B2.lower [absolute; archived numerical output] actual=-2.83583596449944137e-8 expected=-2.835835972969529e-08
+PASS p3.n256.B2.upper [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.B2.width [absolute; archived numerical output] actual=7.25436915284792298e-8 expected=7.25436916131193e-08
+PASS p3.n256.B2.B [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.SD.lower [absolute; archived numerical output] actual=3.79560038355024699e-8 expected=3.795600383550247e-08
+PASS p3.n256.SD.upper [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.SD.width [absolute; archived numerical output] actual=6.22932804798234625e-9 expected=6.2293280479215386e-09
+PASS p3.n256.SD.B [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNB_1e-02.lower [absolute; archived numerical output] actual=-1.43235537102684353e-5 expected=-1.4323553710268484e-05
+PASS p3.n256.BNB_1e-02.upper [absolute; archived numerical output] actual=1.61468581040798693e-5 expected=1.6146858104079866e-05
+PASS p3.n256.BNB_1e-02.width [absolute; archived numerical output] actual=3.04704118143483063e-5 expected=3.047041181434835e-05
+PASS p3.n256.BNB_1e-02.B [absolute; archived numerical output] actual=1.61468581040798693e-5 expected=1.6146858104079866e-05
+PASS p3.n256.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=3.79560038355024699e-8 expected=3.795600383550247e-08
+PASS p3.n256.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=6.22932804798234625e-9 expected=6.2293280479215386e-09
+PASS p3.n256.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNB_1e-04.lower [absolute; archived numerical output] actual=-1.37349522813678175e-6 expected=-1.3734952281368836e-06
+PASS p3.n256.BNB_1e-04.upper [absolute; archived numerical output] actual=1.13835429933109534e-6 expected=1.1383542993309941e-06
+PASS p3.n256.BNB_1e-04.width [absolute; archived numerical output] actual=2.51184952746787730e-6 expected=2.5118495274678777e-06
+PASS p3.n256.BNB_1e-04.B [absolute; archived numerical output] actual=1.37349522813678175e-6 expected=1.3734952281368836e-06
+PASS p3.n256.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=3.79560038355024699e-8 expected=3.795600383550247e-08
+PASS p3.n256.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=6.22932804798234625e-9 expected=6.2293280479215386e-09
+PASS p3.n256.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNB_1e-06.lower [absolute; archived numerical output] actual=3.03881072064155814e-8 expected=3.038810720635912e-08
+PASS p3.n256.BNB_1e-06.upper [absolute; archived numerical output] actual=5.14101533112044254e-8 expected=5.141015331109598e-08
+PASS p3.n256.BNB_1e-06.width [absolute; archived numerical output] actual=2.10220461047888441e-8 expected=2.1022046104736857e-08
+PASS p3.n256.BNB_1e-06.B [absolute; archived numerical output] actual=5.14101533112044254e-8 expected=5.141015331109598e-08
+PASS p3.n256.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=3.79560038355024699e-8 expected=3.795600383550247e-08
+PASS p3.n256.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=6.22932804798234625e-9 expected=6.2293280479215386e-09
+PASS p3.n256.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNB_1e-08.lower [absolute; archived numerical output] actual=4.27249000605952034e-8 expected=4.272490006054199e-08
+PASS p3.n256.BNB_1e-08.upper [absolute; archived numerical output] actual=4.32282191479761748e-8 expected=4.322821914786773e-08
+PASS p3.n256.BNB_1e-08.width [absolute; archived numerical output] actual=5.03319087380971392e-10 expected=5.033190873257356e-10
+PASS p3.n256.BNB_1e-08.B [absolute; archived numerical output] actual=4.32282191479761748e-8 expected=4.322821914786773e-08
+PASS p3.n256.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=4.27249000605952034e-8 expected=4.272490006054199e-08
+PASS p3.n256.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=4.32282191479761748e-8 expected=4.322821914786773e-08
+PASS p3.n256.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=5.03319087380971392e-10 expected=5.033190873257356e-10
+PASS p3.n256.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=4.32282191479761748e-8 expected=4.322821914786773e-08
+PASS p3.n256.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNB_1e-12.lower [absolute; archived numerical output] actual=4.29998128240313184e-8 expected=4.299981282397811e-08
+PASS p3.n256.BNB_1e-12.upper [absolute; archived numerical output] actual=4.30258510031571960e-8 expected=4.302585100304875e-08
+PASS p3.n256.BNB_1e-12.width [absolute; archived numerical output] actual=2.60381791258775121e-11 expected=2.60381790706417e-11
+PASS p3.n256.BNB_1e-12.B [absolute; archived numerical output] actual=4.30258510031571960e-8 expected=4.302585100304875e-08
+PASS p3.n256.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=4.29998128240313184e-8 expected=4.299981282397811e-08
+PASS p3.n256.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=4.30258510031571960e-8 expected=4.302585100304875e-08
+PASS p3.n256.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=2.60381791258775121e-11 expected=2.60381790706417e-11
+PASS p3.n256.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=4.30258510031571960e-8 expected=4.302585100304875e-08
+PASS p3.n256.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n256.boxes_P_1e-02 [exact; archived numerical output] actual=6.55360000000000000e4 expected=65536
+PASS p3.n256.boxes_f_1e-02 [exact; archived numerical output] actual=6.55360000000000000e4 expected=65536
+PASS p3.n256.depth_P_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p3.n256.depth_f_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p3.n256.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n256.boxes_P_1e-04 [exact; archived numerical output] actual=6.55560000000000000e4 expected=65556
+PASS p3.n256.boxes_f_1e-04 [exact; archived numerical output] actual=6.55440000000000000e4 expected=65544
+PASS p3.n256.depth_P_1e-04 [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p3.n256.depth_f_1e-04 [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p3.n256.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n256.boxes_P_1e-06 [exact; archived numerical output] actual=6.56000000000000000e4 expected=65600
+PASS p3.n256.boxes_f_1e-06 [exact; archived numerical output] actual=6.55920000000000000e4 expected=65592
+PASS p3.n256.depth_P_1e-06 [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p3.n256.depth_f_1e-06 [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p3.n256.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n256.boxes_P_1e-08 [exact; archived numerical output] actual=6.56440000000000000e4 expected=65644
+PASS p3.n256.boxes_f_1e-08 [exact; archived numerical output] actual=6.56360000000000000e4 expected=65636
+PASS p3.n256.depth_P_1e-08 [exact; archived numerical output] actual=8.00000000000000000e0 expected=8
+PASS p3.n256.depth_f_1e-08 [exact; archived numerical output] actual=8.00000000000000000e0 expected=8
+PASS p3.n256.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n256.boxes_P_1e-12 [exact; archived numerical output] actual=6.57400000000000000e4 expected=65740
+PASS p3.n256.boxes_f_1e-12 [exact; archived numerical output] actual=7.55796000000000000e5 expected=755796
+PASS p3.n256.depth_P_1e-12 [exact; archived numerical output] actual=1.50000000000000000e1 expected=15
+PASS p3.n256.depth_f_1e-12 [exact; archived numerical output] actual=2.20000000000000000e1 expected=22
+PASS p3.n256.status_1e-12 [status; archived numerical output] actual=converged/box_cap expected=converged/box_cap
+PASS p3.n256.epsilon_min [absolute; archived recovery bound] actual=4.16324970087796048e-10 expected=4.1632497008779605e-10
+PASS p3.n256.epsilon_max [absolute; archived recovery bound] actual=2.97754002095733182e-9 expected=2.977540020957332e-09
+PASS p2.n32.n [exact; archived numerical output] actual=3.20000000000000000e1 expected=32
+PASS p2.n32.p [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n32.scale [absolute; archived numerical output] actual=2.97301376526274419e-2 expected=0.029730137652627442
+PASS p2.n32.active_fit [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p2.n32.active_source [exact; archived numerical output] actual=1.20000000000000000e1 expected=12
+PASS p2.n32.e_lower [absolute; archived numerical output] actual=9.69440297988437299e-5 expected=9.694402979884281e-05
+PASS p2.n32.e_upper [absolute; archived numerical output] actual=9.69440298188634688e-5 expected=9.694402981886186e-05
+PASS p2.n32.E_star [absolute; archived numerical output] actual=9.69440298088535994e-5 expected=9.694402980885234e-05
+PASS p2.n32.B2.lower [absolute; archived numerical output] actual=-1.14365095549985316e-4 expected=-0.00011436509554998797
+PASS p2.n32.B2.upper [absolute; archived numerical output] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p2.n32.B2.width [absolute; archived numerical output] actual=2.64146277104339896e-4 expected=0.00026414627710434266
+PASS p2.n32.B2.B [absolute; archived numerical output] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p2.n32.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.SD.lower [absolute; archived numerical output] actual=-3.52624190278187592e-5 expected=-3.526241902783122e-05
+PASS p2.n32.SD.upper [absolute; archived numerical output] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p2.n32.SD.width [absolute; archived numerical output] actual=1.85043600582173319e-4 expected=0.0001850436005821859
+PASS p2.n32.SD.B [absolute; archived numerical output] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p2.n32.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNB_1e-02.lower [absolute; archived numerical output] actual=7.12171161074744423e-6 expected=7.121711610747573e-06
+PASS p2.n32.BNB_1e-02.upper [absolute; archived numerical output] actual=1.73494434950428243e-4 expected=0.00017349443495042832
+PASS p2.n32.BNB_1e-02.width [absolute; archived numerical output] actual=1.66372723339680795e-4 expected=0.00016637272333968074
+PASS p2.n32.BNB_1e-02.B [absolute; archived numerical output] actual=1.73494434950428243e-4 expected=0.00017349443495042832
+PASS p2.n32.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=7.12171161074744423e-6 expected=7.121711610747573e-06
+PASS p2.n32.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p2.n32.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=1.42659469943607118e-4 expected=0.0001426594699436071
+PASS p2.n32.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p2.n32.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNB_1e-04.lower [absolute; archived numerical output] actual=9.07979788600569938e-5 expected=9.079797886005728e-05
+PASS p2.n32.BNB_1e-04.upper [absolute; archived numerical output] actual=1.00657647505644516e-4 expected=0.0001006576475056456
+PASS p2.n32.BNB_1e-04.width [absolute; archived numerical output] actual=9.85966864558752184e-6 expected=9.859668645588321e-06
+PASS p2.n32.BNB_1e-04.B [absolute; archived numerical output] actual=1.00657647505644516e-4 expected=0.0001006576475056456
+PASS p2.n32.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=9.07979788600569938e-5 expected=9.079797886005728e-05
+PASS p2.n32.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=1.00657647505644516e-4 expected=0.0001006576475056456
+PASS p2.n32.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=9.85966864558752184e-6 expected=9.859668645588321e-06
+PASS p2.n32.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=1.00657647505644516e-4 expected=0.0001006576475056456
+PASS p2.n32.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNB_1e-06.lower [absolute; archived numerical output] actual=9.31456024761412045e-5 expected=9.314560247614146e-05
+PASS p2.n32.BNB_1e-06.upper [absolute; archived numerical output] actual=9.97188782419165652e-5 expected=9.971887824191757e-05
+PASS p2.n32.BNB_1e-06.width [absolute; archived numerical output] actual=6.57327576577536072e-6 expected=6.573275765776106e-06
+PASS p2.n32.BNB_1e-06.B [absolute; archived numerical output] actual=9.97188782419165652e-5 expected=9.971887824191757e-05
+PASS p2.n32.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=9.31456024761412045e-5 expected=9.314560247614146e-05
+PASS p2.n32.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=9.97188782419165652e-5 expected=9.971887824191757e-05
+PASS p2.n32.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=6.57327576577536072e-6 expected=6.573275765776106e-06
+PASS p2.n32.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=9.97188782419165652e-5 expected=9.971887824191757e-05
+PASS p2.n32.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNB_1e-08.lower [absolute; archived numerical output] actual=9.31709888789349322e-5 expected=9.317098887893516e-05
+PASS p2.n32.BNB_1e-08.upper [absolute; archived numerical output] actual=9.97103221469795354e-5 expected=9.971032214698059e-05
+PASS p2.n32.BNB_1e-08.width [absolute; archived numerical output] actual=6.53933326804460326e-6 expected=6.53933326804543e-06
+PASS p2.n32.BNB_1e-08.B [absolute; archived numerical output] actual=9.97103221469795354e-5 expected=9.971032214698059e-05
+PASS p2.n32.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=9.31709888789349322e-5 expected=9.317098887893516e-05
+PASS p2.n32.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=9.97103221469795354e-5 expected=9.971032214698059e-05
+PASS p2.n32.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=6.53933326804460326e-6 expected=6.53933326804543e-06
+PASS p2.n32.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=9.97103221469795354e-5 expected=9.971032214698059e-05
+PASS p2.n32.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNB_1e-12.lower [absolute; archived numerical output] actual=9.31712457269048675e-5 expected=9.317124572690507e-05
+PASS p2.n32.BNB_1e-12.upper [absolute; archived numerical output] actual=9.97102387632990548e-5 expected=9.971023876330011e-05
+PASS p2.n32.BNB_1e-12.width [absolute; archived numerical output] actual=6.53899303639418725e-6 expected=6.538993036395041e-06
+PASS p2.n32.BNB_1e-12.B [absolute; archived numerical output] actual=9.97102387632990548e-5 expected=9.971023876330011e-05
+PASS p2.n32.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=9.31712457269048675e-5 expected=9.317124572690507e-05
+PASS p2.n32.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=9.97102387632990548e-5 expected=9.971023876330011e-05
+PASS p2.n32.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=6.53899303639418725e-6 expected=6.538993036395041e-06
+PASS p2.n32.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=9.97102387632990548e-5 expected=9.971023876330011e-05
+PASS p2.n32.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n32.boxes_P_1e-02 [exact; archived numerical output] actual=1.04000000000000000e3 expected=1040
+PASS p2.n32.boxes_f_1e-02 [exact; archived numerical output] actual=1.03200000000000000e3 expected=1032
+PASS p2.n32.depth_P_1e-02 [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n32.depth_f_1e-02 [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n32.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n32.boxes_P_1e-04 [exact; archived numerical output] actual=1.09200000000000000e3 expected=1092
+PASS p2.n32.boxes_f_1e-04 [exact; archived numerical output] actual=1.08000000000000000e3 expected=1080
+PASS p2.n32.depth_P_1e-04 [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p2.n32.depth_f_1e-04 [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p2.n32.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n32.boxes_P_1e-06 [exact; archived numerical output] actual=1.14400000000000000e3 expected=1144
+PASS p2.n32.boxes_f_1e-06 [exact; archived numerical output] actual=1.12400000000000000e3 expected=1124
+PASS p2.n32.depth_P_1e-06 [exact; archived numerical output] actual=8.00000000000000000e0 expected=8
+PASS p2.n32.depth_f_1e-06 [exact; archived numerical output] actual=8.00000000000000000e0 expected=8
+PASS p2.n32.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n32.boxes_P_1e-08 [exact; archived numerical output] actual=1.19200000000000000e3 expected=1192
+PASS p2.n32.boxes_f_1e-08 [exact; archived numerical output] actual=1.17200000000000000e3 expected=1172
+PASS p2.n32.depth_P_1e-08 [exact; archived numerical output] actual=1.10000000000000000e1 expected=11
+PASS p2.n32.depth_f_1e-08 [exact; archived numerical output] actual=1.20000000000000000e1 expected=12
+PASS p2.n32.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n32.boxes_P_1e-12 [exact; archived numerical output] actual=8.96976000000000000e5 expected=896976
+PASS p2.n32.boxes_f_1e-12 [exact; archived numerical output] actual=9.82684000000000000e5 expected=982684
+PASS p2.n32.depth_P_1e-12 [exact; archived numerical output] actual=2.70000000000000000e1 expected=27
+PASS p2.n32.depth_f_1e-12 [exact; archived numerical output] actual=2.40000000000000000e1 expected=24
+PASS p2.n32.status_1e-12 [status; archived numerical output] actual=box_cap/box_cap expected=box_cap/box_cap
+PASS p2.n32.epsilon_min [absolute; archived recovery bound] actual=1.09972366113742930e-4 expected=0.00010997236611374293
+PASS p2.n32.epsilon_max [absolute; archived recovery bound] actual=7.86704974242146316e-4 expected=0.0007867049742421463
+PASS p3.n32.n [exact; archived numerical output] actual=3.20000000000000000e1 expected=32
+PASS p3.n32.p [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p3.n32.scale [absolute; archived numerical output] actual=2.97301376526274419e-2 expected=0.029730137652627442
+PASS p3.n32.active_fit [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n32.active_source [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n32.e_lower [absolute; archived numerical output] actual=1.55460715300477032e-4 expected=0.00015546071530048148
+PASS p3.n32.e_upper [absolute; archived numerical output] actual=1.55460715327819852e-4 expected=0.00015546071532782432
+PASS p3.n32.E_star [absolute; archived numerical output] actual=1.55460715314148442e-4 expected=0.0001554607153141529
+PASS p3.n32.B2.lower [absolute; archived numerical output] actual=-1.10415933490734072e-4 expected=-0.00011041593349081025
+PASS p3.n32.B2.upper [absolute; archived numerical output] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p3.n32.B2.width [absolute; archived numerical output] actual=2.77981263445155238e-4 expected=0.0002779812634452273
+PASS p3.n32.B2.B [absolute; archived numerical output] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p3.n32.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.SD.lower [absolute; archived numerical output] actual=3.53692446040761497e-5 expected=3.5369244604131634e-05
+PASS p3.n32.SD.upper [absolute; archived numerical output] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p3.n32.SD.width [absolute; archived numerical output] actual=1.32196085350345016e-4 expected=0.00013219608535028544
+PASS p3.n32.SD.B [absolute; archived numerical output] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p3.n32.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNB_1e-02.lower [absolute; archived numerical output] actual=1.01750635310115408e-4 expected=0.0001017506353100971
+PASS p3.n32.BNB_1e-02.upper [absolute; archived numerical output] actual=2.33738381208971308e-4 expected=0.00023373838120897315
+PASS p3.n32.BNB_1e-02.width [absolute; archived numerical output] actual=1.31987745898855886e-4 expected=0.00013198774589887605
+PASS p3.n32.BNB_1e-02.B [absolute; archived numerical output] actual=2.33738381208971308e-4 expected=0.00023373838120897315
+PASS p3.n32.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=1.01750635310115408e-4 expected=0.0001017506353100971
+PASS p3.n32.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p3.n32.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=6.58146946443057440e-5 expected=6.581469464431996e-05
+PASS p3.n32.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p3.n32.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNB_1e-04.lower [absolute; archived numerical output] actual=1.50556760553746948e-4 expected=0.0001505567605537278
+PASS p3.n32.BNB_1e-04.upper [absolute; archived numerical output] actual=1.58806255264534469e-4 expected=0.0001588062552645193
+PASS p3.n32.BNB_1e-04.width [absolute; archived numerical output] actual=8.24949471078752130e-6 expected=8.249494710791479e-06
+PASS p3.n32.BNB_1e-04.B [absolute; archived numerical output] actual=1.58806255264534469e-4 expected=0.0001588062552645193
+PASS p3.n32.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=1.50556760553746948e-4 expected=0.0001505567605537278
+PASS p3.n32.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=1.58806255264534469e-4 expected=0.0001588062552645193
+PASS p3.n32.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=8.24949471078752130e-6 expected=8.249494710791479e-06
+PASS p3.n32.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=1.58806255264534469e-4 expected=0.0001588062552645193
+PASS p3.n32.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNB_1e-06.lower [absolute; archived numerical output] actual=1.51665098635769331e-4 expected=0.00015166509863575152
+PASS p3.n32.BNB_1e-06.upper [absolute; archived numerical output] actual=1.58232646837870279e-4 expected=0.00015823264683785478
+PASS p3.n32.BNB_1e-06.width [absolute; archived numerical output] actual=6.56754820210094892e-6 expected=6.567548202103253e-06
+PASS p3.n32.BNB_1e-06.B [absolute; archived numerical output] actual=1.58232646837870279e-4 expected=0.00015823264683785478
+PASS p3.n32.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=1.51665098635769331e-4 expected=0.00015166509863575152
+PASS p3.n32.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=1.58232646837870279e-4 expected=0.00015823264683785478
+PASS p3.n32.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=6.56754820210094892e-6 expected=6.567548202103253e-06
+PASS p3.n32.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=1.58232646837870279e-4 expected=0.00015823264683785478
+PASS p3.n32.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNB_1e-08.lower [absolute; archived numerical output] actual=1.51687725591678605e-4 expected=0.00015168772559166085
+PASS p3.n32.BNB_1e-08.upper [absolute; archived numerical output] actual=1.58227061597736231e-4 expected=0.00015822706159772067
+PASS p3.n32.BNB_1e-08.width [absolute; archived numerical output] actual=6.53933600605762595e-6 expected=6.5393360060598215e-06
+PASS p3.n32.BNB_1e-08.B [absolute; archived numerical output] actual=1.58227061597736231e-4 expected=0.00015822706159772067
+PASS p3.n32.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=1.51687725591678605e-4 expected=0.00015168772559166085
+PASS p3.n32.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=1.58227061597736231e-4 expected=0.00015822706159772067
+PASS p3.n32.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=6.53933600605762595e-6 expected=6.5393360060598215e-06
+PASS p3.n32.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=1.58227061597736231e-4 expected=0.00015822706159772067
+PASS p3.n32.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNB_1e-12.lower [absolute; archived numerical output] actual=1.51687930642483988e-4 expected=0.0001516879306424663
+PASS p3.n32.BNB_1e-12.upper [absolute; archived numerical output] actual=1.58226924858673640e-4 expected=0.00015822692485865808
+PASS p3.n32.BNB_1e-12.width [absolute; archived numerical output] actual=6.53899421618965213e-6 expected=6.5389942161917934e-06
+PASS p3.n32.BNB_1e-12.B [absolute; archived numerical output] actual=1.58226924858673640e-4 expected=0.00015822692485865808
+PASS p3.n32.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=1.51687930642483988e-4 expected=0.0001516879306424663
+PASS p3.n32.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=1.58226924858673640e-4 expected=0.00015822692485865808
+PASS p3.n32.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=6.53899421618965213e-6 expected=6.5389942161917934e-06
+PASS p3.n32.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=1.58226924858673640e-4 expected=0.00015822692485865808
+PASS p3.n32.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n32.boxes_P_1e-02 [exact; archived numerical output] actual=1.04000000000000000e3 expected=1040
+PASS p3.n32.boxes_f_1e-02 [exact; archived numerical output] actual=1.03200000000000000e3 expected=1032
+PASS p3.n32.depth_P_1e-02 [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p3.n32.depth_f_1e-02 [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p3.n32.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n32.boxes_P_1e-04 [exact; archived numerical output] actual=1.08800000000000000e3 expected=1088
+PASS p3.n32.boxes_f_1e-04 [exact; archived numerical output] actual=1.08000000000000000e3 expected=1080
+PASS p3.n32.depth_P_1e-04 [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p3.n32.depth_f_1e-04 [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p3.n32.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n32.boxes_P_1e-06 [exact; archived numerical output] actual=1.12400000000000000e3 expected=1124
+PASS p3.n32.boxes_f_1e-06 [exact; archived numerical output] actual=1.12400000000000000e3 expected=1124
+PASS p3.n32.depth_P_1e-06 [exact; archived numerical output] actual=7.00000000000000000e0 expected=7
+PASS p3.n32.depth_f_1e-06 [exact; archived numerical output] actual=8.00000000000000000e0 expected=8
+PASS p3.n32.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n32.boxes_P_1e-08 [exact; archived numerical output] actual=1.16800000000000000e3 expected=1168
+PASS p3.n32.boxes_f_1e-08 [exact; archived numerical output] actual=1.17200000000000000e3 expected=1172
+PASS p3.n32.depth_P_1e-08 [exact; archived numerical output] actual=1.10000000000000000e1 expected=11
+PASS p3.n32.depth_f_1e-08 [exact; archived numerical output] actual=1.20000000000000000e1 expected=12
+PASS p3.n32.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+DOCUMENTED p3.n32.boxes_P_1e-12 [exact; archived numerical output] actual=1.20624400000000000e6 expected=1206240 reason=Last-bit floating-point sum differences cause one additional split into four children
+PASS p3.n32.boxes_f_1e-12 [exact; archived numerical output] actual=1.12590000000000000e6 expected=1125900
+PASS p3.n32.depth_P_1e-12 [exact; archived numerical output] actual=2.60000000000000000e1 expected=26
+PASS p3.n32.depth_f_1e-12 [exact; archived numerical output] actual=2.40000000000000000e1 expected=24
+PASS p3.n32.status_1e-12 [status; archived numerical output] actual=box_cap/box_cap expected=box_cap/box_cap
+PASS p3.n32.epsilon_min [absolute; archived recovery bound] actual=1.09972366113742930e-4 expected=0.00010997236611374293
+PASS p3.n32.epsilon_max [absolute; archived recovery bound] actual=7.86704974242146316e-4 expected=0.0007867049742421463
+PASS p2.n512.n [exact; archived numerical output] actual=5.12000000000000000e2 expected=512
+PASS p2.n512.p [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n512.scale [absolute; archived numerical output] actual=2.99730315490668864e-2 expected=0.029973031549066886
+PASS p2.n512.active_fit [exact; archived numerical output] actual=5.00000000000000000e0 expected=5
+PASS p2.n512.active_source [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n512.e_lower [absolute; archived numerical output] actual=1.43411973279970698e-9 expected=1.4341197327968638e-09
+PASS p2.n512.e_upper [absolute; archived numerical output] actual=1.43414681219463539e-9 expected=1.434146812191284e-09
+PASS p2.n512.E_star [absolute; archived numerical output] actual=1.43413327249717119e-9 expected=1.4341332724940738e-09
+PASS p2.n512.B2.lower [absolute; archived numerical output] actual=-1.91285403267754422e-8 expected=-1.9128540314630482e-08
+PASS p2.n512.B2.upper [absolute; archived numerical output] actual=1.95453577219618476e-8 expected=1.9545357741019222e-08
+PASS p2.n512.B2.width [absolute; archived numerical output] actual=3.86738980487372898e-8 expected=3.86738980556497e-08
+PASS p2.n512.B2.B [absolute; archived numerical output] actual=1.95453577219618476e-8 expected=1.9545357741019222e-08
+PASS p2.n512.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.SD.lower [absolute; archived numerical output] actual=4.33486381112529875e-10 expected=4.3348638111361896e-10
+PASS p2.n512.SD.upper [absolute; archived numerical output] actual=2.28584021569307216e-9 expected=2.2858402157030873e-09
+PASS p2.n512.SD.width [absolute; archived numerical output] actual=1.85235383458054223e-9 expected=1.8523538345894683e-09
+PASS p2.n512.SD.B [absolute; archived numerical output] actual=2.28584021569307216e-9 expected=2.2858402157030873e-09
+PASS p2.n512.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNB_1e-02.lower [absolute; archived numerical output] actual=-6.55019716723992460e-6 expected=-6.550197167239925e-06
+PASS p2.n512.BNB_1e-02.upper [absolute; archived numerical output] actual=3.79155719073787303e-6 expected=3.791557190737872e-06
+PASS p2.n512.BNB_1e-02.width [absolute; archived numerical output] actual=1.03417543579777981e-5 expected=1.0341754357977796e-05
+PASS p2.n512.BNB_1e-02.B [absolute; archived numerical output] actual=6.55019716723992460e-6 expected=6.550197167239925e-06
+PASS p2.n512.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=4.33486381112529875e-10 expected=4.3348638111361896e-10
+PASS p2.n512.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=2.28584021569307216e-9 expected=2.2858402157030873e-09
+PASS p2.n512.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=1.85235383458054223e-9 expected=1.8523538345894683e-09
+PASS p2.n512.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=2.28584021569307216e-9 expected=2.2858402157030873e-09
+PASS p2.n512.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNB_1e-04.lower [absolute; archived numerical output] actual=-1.96317450861146415e-6 expected=-1.9631745086114616e-06
+PASS p2.n512.BNB_1e-04.upper [absolute; archived numerical output] actual=2.13633713624563343e-6 expected=2.1363371362456334e-06
+PASS p2.n512.BNB_1e-04.width [absolute; archived numerical output] actual=4.09951164485709801e-6 expected=4.099511644857095e-06
+PASS p2.n512.BNB_1e-04.B [absolute; archived numerical output] actual=2.13633713624563343e-6 expected=2.1363371362456334e-06
+PASS p2.n512.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=4.33486381112529875e-10 expected=4.3348638111361896e-10
+PASS p2.n512.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=2.28584021569307216e-9 expected=2.2858402157030873e-09
+PASS p2.n512.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=1.85235383458054223e-9 expected=1.8523538345894683e-09
+PASS p2.n512.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=2.28584021569307216e-9 expected=2.2858402157030873e-09
+PASS p2.n512.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNB_1e-06.lower [absolute; archived numerical output] actual=-1.50246668285934072e-8 expected=-1.5024666828593612e-08
+PASS p2.n512.BNB_1e-06.upper [absolute; archived numerical output] actual=9.83651223353326744e-9 expected=9.83651223353672e-09
+PASS p2.n512.BNB_1e-06.width [absolute; archived numerical output] actual=2.48611790621266746e-8 expected=2.486117906213033e-08
+PASS p2.n512.BNB_1e-06.B [absolute; archived numerical output] actual=1.50246668285934072e-8 expected=1.5024666828593612e-08
+PASS p2.n512.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=4.33486381112529875e-10 expected=4.3348638111361896e-10
+PASS p2.n512.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=2.28584021569307216e-9 expected=2.2858402157030873e-09
+PASS p2.n512.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=1.85235383458054223e-9 expected=1.8523538345894683e-09
+PASS p2.n512.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=2.28584021569307216e-9 expected=2.2858402157030873e-09
+PASS p2.n512.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNB_1e-08.lower [absolute; archived numerical output] actual=1.23195344938222133e-9 expected=1.2319534493824246e-09
+PASS p2.n512.BNB_1e-08.upper [absolute; archived numerical output] actual=1.55116778621442324e-9 expected=1.5511677862176728e-09
+PASS p2.n512.BNB_1e-08.width [absolute; archived numerical output] actual=3.19214336832201907e-10 expected=3.192143368352482e-10
+PASS p2.n512.BNB_1e-08.B [absolute; archived numerical output] actual=1.55116778621442324e-9 expected=1.5511677862176728e-09
+PASS p2.n512.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=1.23195344938222133e-9 expected=1.2319534493824246e-09
+PASS p2.n512.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=1.55116778621442324e-9 expected=1.5511677862176728e-09
+PASS p2.n512.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=3.19214336832201907e-10 expected=3.192143368352482e-10
+PASS p2.n512.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=1.55116778621442324e-9 expected=1.5511677862176728e-09
+PASS p2.n512.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNB_1e-12.lower [absolute; archived numerical output] actual=1.43311067275834120e-9 expected=1.4331106727583412e-09
+PASS p2.n512.BNB_1e-12.upper [absolute; archived numerical output] actual=1.43514729768197638e-9 expected=1.4351472976853275e-09
+PASS p2.n512.BNB_1e-12.width [absolute; archived numerical output] actual=2.03662492363518700e-12 expected=2.0366249269863025e-12
+PASS p2.n512.BNB_1e-12.B [absolute; archived numerical output] actual=1.43514729768197638e-9 expected=1.4351472976853275e-09
+PASS p2.n512.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=1.43311067275834120e-9 expected=1.4331106727583412e-09
+PASS p2.n512.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=1.43514729768197638e-9 expected=1.4351472976853275e-09
+PASS p2.n512.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=2.03662492363518700e-12 expected=2.0366249269863025e-12
+PASS p2.n512.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=1.43514729768197638e-9 expected=1.4351472976853275e-09
+PASS p2.n512.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.boxes_P_1e-02 [exact; archived numerical output] actual=2.62144000000000000e5 expected=262144
+PASS p2.n512.boxes_f_1e-02 [exact; archived numerical output] actual=2.62144000000000000e5 expected=262144
+PASS p2.n512.depth_P_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p2.n512.depth_f_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p2.n512.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n512.boxes_P_1e-04 [exact; archived numerical output] actual=2.62152000000000000e5 expected=262152
+PASS p2.n512.boxes_f_1e-04 [exact; archived numerical output] actual=2.62144000000000000e5 expected=262144
+PASS p2.n512.depth_P_1e-04 [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n512.depth_f_1e-04 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p2.n512.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n512.boxes_P_1e-06 [exact; archived numerical output] actual=2.62204000000000000e5 expected=262204
+PASS p2.n512.boxes_f_1e-06 [exact; archived numerical output] actual=2.62188000000000000e5 expected=262188
+PASS p2.n512.depth_P_1e-06 [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p2.n512.depth_f_1e-06 [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p2.n512.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n512.boxes_P_1e-08 [exact; archived numerical output] actual=2.62252000000000000e5 expected=262252
+PASS p2.n512.boxes_f_1e-08 [exact; archived numerical output] actual=2.62232000000000000e5 expected=262232
+PASS p2.n512.depth_P_1e-08 [exact; archived numerical output] actual=8.00000000000000000e0 expected=8
+PASS p2.n512.depth_f_1e-08 [exact; archived numerical output] actual=7.00000000000000000e0 expected=7
+PASS p2.n512.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n512.boxes_P_1e-12 [exact; archived numerical output] actual=2.62360000000000000e5 expected=262360
+PASS p2.n512.boxes_f_1e-12 [exact; archived numerical output] actual=1.33954400000000000e6 expected=1339544
+PASS p2.n512.depth_P_1e-12 [exact; archived numerical output] actual=1.50000000000000000e1 expected=15
+PASS p2.n512.depth_f_1e-12 [exact; archived numerical output] actual=2.10000000000000000e1 expected=21
+PASS p2.n512.status_1e-12 [status; archived numerical output] actual=converged/box_cap expected=converged/box_cap
+PASS p2.n512.epsilon_min [absolute; archived recovery bound] actual=6.67642905684470380e-12 expected=6.676429056844704e-12
+PASS p2.n512.epsilon_max [absolute; archived recovery bound] actual=4.70534870741502844e-11 expected=4.7053487074150284e-11
+PASS p3.n512.n [exact; archived numerical output] actual=5.12000000000000000e2 expected=512
+PASS p3.n512.p [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p3.n512.scale [absolute; archived numerical output] actual=2.99730315490668864e-2 expected=0.029973031549066886
+PASS p3.n512.active_fit [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n512.active_source [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p3.n512.e_lower [absolute; archived numerical output] actual=2.64551719643668761e-9 expected=2.6455171964310007e-09
+PASS p3.n512.e_upper [absolute; archived numerical output] actual=2.64553171288672968e-9 expected=2.6455317128818547e-09
+PASS p3.n512.E_star [absolute; archived numerical output] actual=2.64552445466170864e-9 expected=2.645524454656428e-09
+PASS p3.n512.B2.lower [absolute; archived numerical output] actual=-1.77754108490792882e-9 expected=-1.777541179248153e-09
+PASS p3.n512.B2.upper [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.B2.width [absolute; archived numerical output] actual=4.54138715478576933e-9 expected=4.541387249106439e-09
+PASS p3.n512.B2.B [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.SD.lower [absolute; archived numerical output] actual=2.38340884626637368e-9 expected=2.383408846013287e-09
+PASS p3.n512.SD.upper [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.SD.width [absolute; archived numerical output] actual=3.80437223611466837e-10 expected=3.8043722384499936e-10
+PASS p3.n512.SD.B [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNB_1e-02.lower [absolute; archived numerical output] actual=-3.38328179545695818e-6 expected=-3.383281795456973e-06
+PASS p3.n512.BNB_1e-02.upper [absolute; archived numerical output] actual=3.79179674756744051e-6 expected=3.7917967475674375e-06
+PASS p3.n512.BNB_1e-02.width [absolute; archived numerical output] actual=7.17507854302439869e-6 expected=7.1750785430244105e-06
+PASS p3.n512.BNB_1e-02.B [absolute; archived numerical output] actual=3.79179674756744051e-6 expected=3.7917967475674375e-06
+PASS p3.n512.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=2.38340884626637368e-9 expected=2.383408846013287e-09
+PASS p3.n512.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=3.80437223611466837e-10 expected=3.8043722384499936e-10
+PASS p3.n512.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNB_1e-04.lower [absolute; archived numerical output] actual=-1.41456117835156734e-6 expected=-1.4145611783515866e-06
+PASS p3.n512.BNB_1e-04.upper [absolute; archived numerical output] actual=2.13726917843613733e-6 expected=2.13726917843613e-06
+PASS p3.n512.BNB_1e-04.width [absolute; archived numerical output] actual=3.55183035678770467e-6 expected=3.551830356787717e-06
+PASS p3.n512.BNB_1e-04.B [absolute; archived numerical output] actual=2.13726917843613733e-6 expected=2.13726917843613e-06
+PASS p3.n512.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=2.38340884626637368e-9 expected=2.383408846013287e-09
+PASS p3.n512.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=3.80437223611466837e-10 expected=3.8043722384499936e-10
+PASS p3.n512.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNB_1e-06.lower [absolute; archived numerical output] actual=-9.99453799273496645e-9 expected=-9.994537992759238e-09
+PASS p3.n512.BNB_1e-06.upper [absolute; archived numerical output] actual=1.10316279402348008e-8 expected=1.103162794019804e-08
+PASS p3.n512.BNB_1e-06.width [absolute; archived numerical output] actual=2.10261659329697689e-8 expected=2.1026165932957275e-08
+PASS p3.n512.BNB_1e-06.B [absolute; archived numerical output] actual=1.10316279402348008e-8 expected=1.103162794019804e-08
+PASS p3.n512.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=2.38340884626637368e-9 expected=2.383408846013287e-09
+PASS p3.n512.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=3.80437223611466837e-10 expected=3.8043722384499936e-10
+PASS p3.n512.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNB_1e-08.lower [absolute; archived numerical output] actual=2.36448327480133344e-9 expected=2.3644832747802106e-09
+PASS p3.n512.BNB_1e-08.upper [absolute; archived numerical output] actual=2.86204656932919114e-9 expected=2.862046569291515e-09
+PASS p3.n512.BNB_1e-08.width [absolute; archived numerical output] actual=4.97563294527857696e-10 expected=4.975632945113046e-10
+PASS p3.n512.BNB_1e-08.B [absolute; archived numerical output] actual=2.86204656932919114e-9 expected=2.862046569291515e-09
+PASS p3.n512.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=2.38340884626637368e-9 expected=2.383408846013287e-09
+PASS p3.n512.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=3.80437223611466837e-10 expected=3.8043722384499936e-10
+PASS p3.n512.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNB_1e-12.lower [absolute; archived numerical output] actual=2.64449461695104715e-9 expected=2.6444946169301273e-09
+PASS p3.n512.BNB_1e-12.upper [absolute; archived numerical output] actual=2.64655542116035147e-9 expected=2.6465554211224724e-09
+PASS p3.n512.BNB_1e-12.width [absolute; archived numerical output] actual=2.06080420930431763e-12 expected=2.060804192345047e-12
+PASS p3.n512.BNB_1e-12.B [absolute; archived numerical output] actual=2.64655542116035147e-9 expected=2.6465554211224724e-09
+PASS p3.n512.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=2.64449461695104715e-9 expected=2.6444946169301273e-09
+PASS p3.n512.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=2.64655542116035147e-9 expected=2.6465554211224724e-09
+PASS p3.n512.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=2.06080420930431763e-12 expected=2.060804192345047e-12
+PASS p3.n512.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=2.64655542116035147e-9 expected=2.6465554211224724e-09
+PASS p3.n512.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.boxes_P_1e-02 [exact; archived numerical output] actual=2.62144000000000000e5 expected=262144
+PASS p3.n512.boxes_f_1e-02 [exact; archived numerical output] actual=2.62144000000000000e5 expected=262144
+PASS p3.n512.depth_P_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p3.n512.depth_f_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p3.n512.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n512.boxes_P_1e-04 [exact; archived numerical output] actual=2.62152000000000000e5 expected=262152
+PASS p3.n512.boxes_f_1e-04 [exact; archived numerical output] actual=2.62144000000000000e5 expected=262144
+PASS p3.n512.depth_P_1e-04 [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n512.depth_f_1e-04 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p3.n512.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n512.boxes_P_1e-06 [exact; archived numerical output] actual=2.62196000000000000e5 expected=262196
+PASS p3.n512.boxes_f_1e-06 [exact; archived numerical output] actual=2.62188000000000000e5 expected=262188
+PASS p3.n512.depth_P_1e-06 [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n512.depth_f_1e-06 [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n512.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n512.boxes_P_1e-08 [exact; archived numerical output] actual=2.62240000000000000e5 expected=262240
+PASS p3.n512.boxes_f_1e-08 [exact; archived numerical output] actual=2.62232000000000000e5 expected=262232
+PASS p3.n512.depth_P_1e-08 [exact; archived numerical output] actual=7.00000000000000000e0 expected=7
+PASS p3.n512.depth_f_1e-08 [exact; archived numerical output] actual=7.00000000000000000e0 expected=7
+PASS p3.n512.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n512.boxes_P_1e-12 [exact; archived numerical output] actual=2.62332000000000000e5 expected=262332
+PASS p3.n512.boxes_f_1e-12 [exact; archived numerical output] actual=1.34486000000000000e6 expected=1344860
+PASS p3.n512.depth_P_1e-12 [exact; archived numerical output] actual=1.40000000000000000e1 expected=14
+PASS p3.n512.depth_f_1e-12 [exact; archived numerical output] actual=2.10000000000000000e1 expected=21
+PASS p3.n512.status_1e-12 [status; archived numerical output] actual=converged/box_cap expected=converged/box_cap
+PASS p3.n512.epsilon_min [absolute; archived recovery bound] actual=6.67642905684470380e-12 expected=6.676429056844704e-12
+PASS p3.n512.epsilon_max [absolute; archived recovery bound] actual=4.70534870741502844e-11 expected=4.7053487074150284e-11
+PASS p2.n64.n [exact; archived numerical output] actual=6.40000000000000000e1 expected=64
+PASS p2.n64.p [exact; archived numerical output] actual=2.00000000000000000e0 expected=2
+PASS p2.n64.scale [absolute; archived numerical output] actual=2.99451473428393733e-2 expected=0.029945147342839373
+PASS p2.n64.active_fit [exact; archived numerical output] actual=6.00000000000000000e0 expected=6
+PASS p2.n64.active_source [exact; archived numerical output] actual=6.00000000000000000e0 expected=6
+PASS p2.n64.e_lower [absolute; archived numerical output] actual=4.55529784019721980e-6 expected=4.555297840197382e-06
+PASS p2.n64.e_upper [absolute; archived numerical output] actual=4.55529786706353025e-6 expected=4.555297867063715e-06
+PASS p2.n64.E_star [absolute; archived numerical output] actual=4.55529785363037545e-6 expected=4.555297853630548e-06
+PASS p2.n64.B2.lower [absolute; archived numerical output] actual=-1.08742145091065271e-5 expected=-1.0874214509083778e-05
+PASS p2.n64.B2.upper [absolute; archived numerical output] actual=1.28242087565447277e-5 expected=1.282420875655658e-05
+PASS p2.n64.B2.width [absolute; archived numerical output] actual=2.36984232656512565e-5 expected=2.3698423265640357e-05
+PASS p2.n64.B2.B [absolute; archived numerical output] actual=1.28242087565447277e-5 expected=1.282420875655658e-05
+PASS p2.n64.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.SD.lower [absolute; archived numerical output] actual=1.20893490497221845e-6 expected=1.208934904972166e-06
+PASS p2.n64.SD.upper [absolute; archived numerical output] actual=9.76543771880274112e-6 expected=9.765437718802719e-06
+PASS p2.n64.SD.width [absolute; archived numerical output] actual=8.55650281383052352e-6 expected=8.556502813830554e-06
+PASS p2.n64.SD.B [absolute; archived numerical output] actual=9.76543771880274112e-6 expected=9.765437718802719e-06
+PASS p2.n64.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNB_1e-02.lower [absolute; archived numerical output] actual=-8.17727032567805440e-5 expected=-8.177270325678031e-05
+PASS p2.n64.BNB_1e-02.upper [absolute; archived numerical output] actual=1.21659742871277631e-4 expected=0.00012165974287127792
+PASS p2.n64.BNB_1e-02.width [absolute; archived numerical output] actual=2.03432446128058188e-4 expected=0.00020343244612805824
+PASS p2.n64.BNB_1e-02.B [absolute; archived numerical output] actual=1.21659742871277631e-4 expected=0.00012165974287127792
+PASS p2.n64.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=1.20893490497221845e-6 expected=1.208934904972166e-06
+PASS p2.n64.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=9.76543771880274112e-6 expected=9.765437718802719e-06
+PASS p2.n64.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=8.55650281383052352e-6 expected=8.556502813830554e-06
+PASS p2.n64.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=9.76543771880274112e-6 expected=9.765437718802719e-06
+PASS p2.n64.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNB_1e-04.lower [absolute; archived numerical output] actual=2.55810304728386134e-6 expected=2.558103047284148e-06
+PASS p2.n64.BNB_1e-04.upper [absolute; archived numerical output] actual=5.75570444192283745e-6 expected=5.75570444192333e-06
+PASS p2.n64.BNB_1e-04.width [absolute; archived numerical output] actual=3.19760139463897611e-6 expected=3.1976013946391824e-06
+PASS p2.n64.BNB_1e-04.B [absolute; archived numerical output] actual=5.75570444192283745e-6 expected=5.75570444192333e-06
+PASS p2.n64.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=2.55810304728386134e-6 expected=2.558103047284148e-06
+PASS p2.n64.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=5.75570444192283745e-6 expected=5.75570444192333e-06
+PASS p2.n64.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=3.19760139463897611e-6 expected=3.1976013946391824e-06
+PASS p2.n64.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=5.75570444192283745e-6 expected=5.75570444192333e-06
+PASS p2.n64.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNB_1e-06.lower [absolute; archived numerical output] actual=4.48178746930619244e-6 expected=4.481787469306465e-06
+PASS p2.n64.BNB_1e-06.upper [absolute; archived numerical output] actual=4.61978620879269849e-6 expected=4.619786208793183e-06
+PASS p2.n64.BNB_1e-06.width [absolute; archived numerical output] actual=1.37998739486506049e-7 expected=1.379987394867178e-07
+PASS p2.n64.BNB_1e-06.B [absolute; archived numerical output] actual=4.61978620879269849e-6 expected=4.619786208793183e-06
+PASS p2.n64.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=4.48178746930619244e-6 expected=4.481787469306465e-06
+PASS p2.n64.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=4.61978620879269849e-6 expected=4.619786208793183e-06
+PASS p2.n64.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=1.37998739486506049e-7 expected=1.379987394867178e-07
+PASS p2.n64.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=4.61978620879269849e-6 expected=4.619786208793183e-06
+PASS p2.n64.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNB_1e-08.lower [absolute; archived numerical output] actual=4.50330839959186366e-6 expected=4.503308399592136e-06
+PASS p2.n64.BNB_1e-08.upper [absolute; archived numerical output] actual=4.60576302579005562e-6 expected=4.605763025790541e-06
+PASS p2.n64.BNB_1e-08.width [absolute; archived numerical output] actual=1.02454626198191965e-7 expected=1.0245462619840457e-07
+PASS p2.n64.BNB_1e-08.B [absolute; archived numerical output] actual=4.60576302579005562e-6 expected=4.605763025790541e-06
+PASS p2.n64.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=4.50330839959186366e-6 expected=4.503308399592136e-06
+PASS p2.n64.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=4.60576302579005562e-6 expected=4.605763025790541e-06
+PASS p2.n64.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=1.02454626198191965e-7 expected=1.0245462619840457e-07
+PASS p2.n64.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=4.60576302579005562e-6 expected=4.605763025790541e-06
+PASS p2.n64.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNB_1e-12.lower [absolute; archived numerical output] actual=4.50350015570477460e-6 expected=4.503500155705049e-06
+PASS p2.n64.BNB_1e-12.upper [absolute; archived numerical output] actual=4.60567267741210408e-6 expected=4.605672677412591e-06
+PASS p2.n64.BNB_1e-12.width [absolute; archived numerical output] actual=1.02172521707329481e-7 expected=1.0217252170754209e-07
+PASS p2.n64.BNB_1e-12.B [absolute; archived numerical output] actual=4.60567267741210408e-6 expected=4.605672677412591e-06
+PASS p2.n64.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=4.50350015570477460e-6 expected=4.503500155705049e-06
+PASS p2.n64.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=4.60567267741210408e-6 expected=4.605672677412591e-06
+PASS p2.n64.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=1.02172521707329481e-7 expected=1.0217252170754209e-07
+PASS p2.n64.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=4.60567267741210408e-6 expected=4.605672677412591e-06
+PASS p2.n64.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.boxes_P_1e-02 [exact; archived numerical output] actual=4.10000000000000000e3 expected=4100
+PASS p2.n64.boxes_f_1e-02 [exact; archived numerical output] actual=4.09600000000000000e3 expected=4096
+PASS p2.n64.depth_P_1e-02 [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p2.n64.depth_f_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p2.n64.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n64.boxes_P_1e-04 [exact; archived numerical output] actual=4.15200000000000000e3 expected=4152
+PASS p2.n64.boxes_f_1e-04 [exact; archived numerical output] actual=4.12800000000000000e3 expected=4128
+PASS p2.n64.depth_P_1e-04 [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p2.n64.depth_f_1e-04 [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p2.n64.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n64.boxes_P_1e-06 [exact; archived numerical output] actual=4.20000000000000000e3 expected=4200
+PASS p2.n64.boxes_f_1e-06 [exact; archived numerical output] actual=4.17200000000000000e3 expected=4172
+PASS p2.n64.depth_P_1e-06 [exact; archived numerical output] actual=7.00000000000000000e0 expected=7
+PASS p2.n64.depth_f_1e-06 [exact; archived numerical output] actual=7.00000000000000000e0 expected=7
+PASS p2.n64.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n64.boxes_P_1e-08 [exact; archived numerical output] actual=4.24400000000000000e3 expected=4244
+PASS p2.n64.boxes_f_1e-08 [exact; archived numerical output] actual=4.21600000000000000e3 expected=4216
+PASS p2.n64.depth_P_1e-08 [exact; archived numerical output] actual=1.10000000000000000e1 expected=11
+PASS p2.n64.depth_f_1e-08 [exact; archived numerical output] actual=1.00000000000000000e1 expected=10
+PASS p2.n64.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p2.n64.boxes_P_1e-12 [exact; archived numerical output] actual=4.34400000000000000e3 expected=4344
+PASS p2.n64.boxes_f_1e-12 [exact; archived numerical output] actual=2.04456000000000000e6 expected=2044560
+PASS p2.n64.depth_P_1e-12 [exact; archived numerical output] actual=1.80000000000000000e1 expected=18
+PASS p2.n64.depth_f_1e-12 [exact; archived numerical output] actual=2.50000000000000000e1 expected=25
+PASS p2.n64.status_1e-12 [status; archived numerical output] actual=converged/box_cap expected=converged/box_cap
+PASS p2.n64.epsilon_min [absolute; archived recovery bound] actual=1.70598066512817611e-6 expected=1.7059806651281761e-06
+PASS p2.n64.epsilon_max [absolute; archived recovery bound] actual=1.22040058424928124e-5 expected=1.2204005842492812e-05
+PASS p3.n64.n [exact; archived numerical output] actual=6.40000000000000000e1 expected=64
+PASS p3.n64.p [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p3.n64.scale [absolute; archived numerical output] actual=2.99451473428393733e-2 expected=0.029945147342839373
+PASS p3.n64.active_fit [exact; archived numerical output] actual=6.00000000000000000e0 expected=6
+PASS p3.n64.active_source [exact; archived numerical output] actual=3.00000000000000000e0 expected=3
+PASS p3.n64.e_lower [absolute; archived numerical output] actual=1.10294678348656287e-5 expected=1.1029467834865463e-05
+PASS p3.n64.e_upper [absolute; archived numerical output] actual=1.10294678616565541e-5 expected=1.1029467861656429e-05
+PASS p3.n64.E_star [absolute; archived numerical output] actual=1.10294678482610923e-5 expected=1.1029467848260947e-05
+PASS p3.n64.B2.lower [absolute; archived numerical output] actual=-7.19110334881943442e-6 expected=-7.191103348914682e-06
+PASS p3.n64.B2.upper [absolute; archived numerical output] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.B2.width [absolute; archived numerical output] actual=1.83656253201112480e-5 expected=1.8365625320205445e-05
+PASS p3.n64.B2.B [absolute; archived numerical output] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.B2.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.SD.lower [absolute; archived numerical output] actual=7.84496753686100501e-6 expected=7.844967536861005e-06
+PASS p3.n64.SD.upper [absolute; archived numerical output] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.SD.width [absolute; archived numerical output] actual=3.32955443443080683e-6 expected=3.3295544344297565e-06
+PASS p3.n64.SD.B [absolute; archived numerical output] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.SD.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNB_1e-02.lower [absolute; archived numerical output] actual=-3.98446682929822326e-5 expected=-3.984466829298226e-05
+PASS p3.n64.BNB_1e-02.upper [absolute; archived numerical output] actual=1.28491959368994674e-4 expected=0.00012849195936899405
+PASS p3.n64.BNB_1e-02.width [absolute; archived numerical output] actual=1.68336627661976913e-4 expected=0.00016833662766197632
+PASS p3.n64.BNB_1e-02.B [absolute; archived numerical output] actual=1.28491959368994674e-4 expected=0.00012849195936899405
+PASS p3.n64.BNB_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNBcapSD_1e-02.lower [absolute; archived numerical output] actual=7.84496753686100501e-6 expected=7.844967536861005e-06
+PASS p3.n64.BNBcapSD_1e-02.upper [absolute; archived numerical output] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.BNBcapSD_1e-02.width [absolute; archived numerical output] actual=3.32955443443080683e-6 expected=3.3295544344297565e-06
+PASS p3.n64.BNBcapSD_1e-02.B [absolute; archived numerical output] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.BNBcapSD_1e-02.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNB_1e-04.lower [absolute; archived numerical output] actual=9.54990634266997359e-6 expected=9.54990634266938e-06
+PASS p3.n64.BNB_1e-04.upper [absolute; archived numerical output] actual=1.21486231913873693e-5 expected=1.2148623191386192e-05
+PASS p3.n64.BNB_1e-04.width [absolute; archived numerical output] actual=2.59871684871739574e-6 expected=2.5987168487168113e-06
+PASS p3.n64.BNB_1e-04.B [absolute; archived numerical output] actual=1.21486231913873693e-5 expected=1.2148623191386192e-05
+PASS p3.n64.BNB_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNBcapSD_1e-04.lower [absolute; archived numerical output] actual=9.54990634266997359e-6 expected=9.54990634266938e-06
+PASS p3.n64.BNBcapSD_1e-04.upper [absolute; archived numerical output] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.BNBcapSD_1e-04.width [absolute; archived numerical output] actual=1.62461562862183825e-6 expected=1.6246156286213808e-06
+PASS p3.n64.BNBcapSD_1e-04.B [absolute; archived numerical output] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.BNBcapSD_1e-04.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNB_1e-06.lower [absolute; archived numerical output] actual=1.09659015929466349e-5 expected=1.0965901592946125e-05
+PASS p3.n64.BNB_1e-06.upper [absolute; archived numerical output] actual=1.10880559060283685e-5 expected=1.1088055906027157e-05
+PASS p3.n64.BNB_1e-06.width [absolute; archived numerical output] actual=1.22154313081733644e-7 expected=1.221543130810323e-07
+PASS p3.n64.BNB_1e-06.B [absolute; archived numerical output] actual=1.10880559060283685e-5 expected=1.1088055906027157e-05
+PASS p3.n64.BNB_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNBcapSD_1e-06.lower [absolute; archived numerical output] actual=1.09659015929466349e-5 expected=1.0965901592946125e-05
+PASS p3.n64.BNBcapSD_1e-06.upper [absolute; archived numerical output] actual=1.10880559060283685e-5 expected=1.1088055906027157e-05
+PASS p3.n64.BNBcapSD_1e-06.width [absolute; archived numerical output] actual=1.22154313081733644e-7 expected=1.221543130810323e-07
+PASS p3.n64.BNBcapSD_1e-06.B [absolute; archived numerical output] actual=1.10880559060283685e-5 expected=1.1088055906027157e-05
+PASS p3.n64.BNBcapSD_1e-06.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNB_1e-08.lower [absolute; archived numerical output] actual=1.09774015521461994e-5 expected=1.0977401552145703e-05
+PASS p3.n64.BNB_1e-08.upper [absolute; archived numerical output] actual=1.10800250956905799e-5 expected=1.1080025095689364e-05
+PASS p3.n64.BNB_1e-08.width [absolute; archived numerical output] actual=1.02623543544380494e-7 expected=1.0262354354366052e-07
+PASS p3.n64.BNB_1e-08.B [absolute; archived numerical output] actual=1.10800250956905799e-5 expected=1.1080025095689364e-05
+PASS p3.n64.BNB_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNBcapSD_1e-08.lower [absolute; archived numerical output] actual=1.09774015521461994e-5 expected=1.0977401552145703e-05
+PASS p3.n64.BNBcapSD_1e-08.upper [absolute; archived numerical output] actual=1.10800250956905799e-5 expected=1.1080025095689364e-05
+PASS p3.n64.BNBcapSD_1e-08.width [absolute; archived numerical output] actual=1.02623543544380494e-7 expected=1.0262354354366052e-07
+PASS p3.n64.BNBcapSD_1e-08.B [absolute; archived numerical output] actual=1.10800250956905799e-5 expected=1.1080025095689364e-05
+PASS p3.n64.BNBcapSD_1e-08.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNB_1e-12.lower [absolute; archived numerical output] actual=1.09776701082516759e-5 expected=1.0977670108251181e-05
+PASS p3.n64.BNB_1e-12.upper [absolute; archived numerical output] actual=1.10798427255742063e-5 expected=1.1079842725572995e-05
+PASS p3.n64.BNB_1e-12.width [absolute; archived numerical output] actual=1.02172617322530385e-7 expected=1.021726173218138e-07
+PASS p3.n64.BNB_1e-12.B [absolute; archived numerical output] actual=1.10798427255742063e-5 expected=1.1079842725572995e-05
+PASS p3.n64.BNB_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.BNBcapSD_1e-12.lower [absolute; archived numerical output] actual=1.09776701082516759e-5 expected=1.0977670108251181e-05
+PASS p3.n64.BNBcapSD_1e-12.upper [absolute; archived numerical output] actual=1.10798427255742063e-5 expected=1.1079842725572995e-05
+PASS p3.n64.BNBcapSD_1e-12.width [absolute; archived numerical output] actual=1.02172617322530385e-7 expected=1.021726173218138e-07
+PASS p3.n64.BNBcapSD_1e-12.B [absolute; archived numerical output] actual=1.10798427255742063e-5 expected=1.1079842725572995e-05
+PASS p3.n64.BNBcapSD_1e-12.covers [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.boxes_P_1e-02 [exact; archived numerical output] actual=4.10000000000000000e3 expected=4100
+PASS p3.n64.boxes_f_1e-02 [exact; archived numerical output] actual=4.09600000000000000e3 expected=4096
+PASS p3.n64.depth_P_1e-02 [exact; archived numerical output] actual=1.00000000000000000e0 expected=1
+PASS p3.n64.depth_f_1e-02 [exact; archived numerical output] actual=0.00000000000000000e0 expected=0
+PASS p3.n64.status_1e-02 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n64.boxes_P_1e-04 [exact; archived numerical output] actual=4.14800000000000000e3 expected=4148
+PASS p3.n64.boxes_f_1e-04 [exact; archived numerical output] actual=4.12800000000000000e3 expected=4128
+PASS p3.n64.depth_P_1e-04 [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n64.depth_f_1e-04 [exact; archived numerical output] actual=4.00000000000000000e0 expected=4
+PASS p3.n64.status_1e-04 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n64.boxes_P_1e-06 [exact; archived numerical output] actual=4.19200000000000000e3 expected=4192
+PASS p3.n64.boxes_f_1e-06 [exact; archived numerical output] actual=4.17200000000000000e3 expected=4172
+PASS p3.n64.depth_P_1e-06 [exact; archived numerical output] actual=7.00000000000000000e0 expected=7
+PASS p3.n64.depth_f_1e-06 [exact; archived numerical output] actual=7.00000000000000000e0 expected=7
+PASS p3.n64.status_1e-06 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n64.boxes_P_1e-08 [exact; archived numerical output] actual=4.23200000000000000e3 expected=4232
+PASS p3.n64.boxes_f_1e-08 [exact; archived numerical output] actual=4.21600000000000000e3 expected=4216
+PASS p3.n64.depth_P_1e-08 [exact; archived numerical output] actual=1.00000000000000000e1 expected=10
+PASS p3.n64.depth_f_1e-08 [exact; archived numerical output] actual=1.00000000000000000e1 expected=10
+PASS p3.n64.status_1e-08 [status; archived numerical output] actual=converged/converged expected=converged/converged
+PASS p3.n64.boxes_P_1e-12 [exact; archived numerical output] actual=4.36800000000000000e3 expected=4368
+PASS p3.n64.boxes_f_1e-12 [exact; archived numerical output] actual=5.68148000000000000e5 expected=568148
+PASS p3.n64.depth_P_1e-12 [exact; archived numerical output] actual=2.00000000000000000e1 expected=20
+PASS p3.n64.depth_f_1e-12 [exact; archived numerical output] actual=2.40000000000000000e1 expected=24
+PASS p3.n64.status_1e-12 [status; archived numerical output] actual=converged/box_cap expected=converged/box_cap
+PASS p3.n64.epsilon_min [absolute; archived recovery bound] actual=1.70598066512817611e-6 expected=1.7059806651281761e-06
+PASS p3.n64.epsilon_max [absolute; archived recovery bound] actual=1.22040058424928124e-5 expected=1.2204005842492812e-05
+PASS p2.n128.root.lower [absolute; archived rational root bracket] actual=-1.24019027266025337e-6 expected=-1.240190272662657e-06
+PASS p2.n128.root.upper [absolute; archived rational root bracket] actual=1.35075026769173301e-6 expected=1.3507502676923325e-06
+PASS p2.n128.root.width [absolute; archived rational root bracket] actual=2.59094054035198638e-6 expected=2.5909405403549895e-06
+PASS p2.n128.root.B [absolute; archived rational root bracket] actual=1.35075026769173301e-6 expected=1.3507502676923325e-06
+PASS p3.n128.root.lower [absolute; archived rational root bracket] actual=-4.53082072081981437e-7 expected=-4.530820721297137e-07
+PASS p3.n128.root.upper [absolute; archived rational root bracket] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.root.width [absolute; archived rational root bracket] actual=1.15715683835588474e-6 expected=1.1571568384034499e-06
+PASS p3.n128.root.B [absolute; archived rational root bracket] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p2.n256.root.lower [absolute; archived rational root bracket] actual=-1.52803991618365567e-7 expected=-1.528039915880966e-07
+PASS p2.n256.root.upper [absolute; archived rational root bracket] actual=1.59553161262152516e-7 expected=1.5955316126286704e-07
+PASS p2.n256.root.width [absolute; archived rational root bracket] actual=3.12357152880518083e-7 expected=3.123571528509637e-07
+PASS p2.n256.root.B [absolute; archived rational root bracket] actual=1.59553161262152516e-7 expected=1.5955316126286704e-07
+PASS p3.n256.root.lower [absolute; archived rational root bracket] actual=-2.83583596449944137e-8 expected=-2.835835972969529e-08
+PASS p3.n256.root.upper [absolute; archived rational root bracket] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.root.width [absolute; archived rational root bracket] actual=7.25436915284792298e-8 expected=7.25436916131193e-08
+PASS p3.n256.root.B [absolute; archived rational root bracket] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p2.n32.root.lower [absolute; archived rational root bracket] actual=-1.14365095549985316e-4 expected=-0.00011436509554998797
+PASS p2.n32.root.upper [absolute; archived rational root bracket] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p2.n32.root.width [absolute; archived rational root bracket] actual=2.64146277104339896e-4 expected=0.00026414627710434266
+PASS p2.n32.root.B [absolute; archived rational root bracket] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p3.n32.root.lower [absolute; archived rational root bracket] actual=-1.10415933490734072e-4 expected=-0.00011041593349081025
+PASS p3.n32.root.upper [absolute; archived rational root bracket] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p3.n32.root.width [absolute; archived rational root bracket] actual=2.77981263445155238e-4 expected=0.0002779812634452273
+PASS p3.n32.root.B [absolute; archived rational root bracket] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p2.n512.root.lower [absolute; archived rational root bracket] actual=-1.91285403267754422e-8 expected=-1.9128540314630482e-08
+PASS p2.n512.root.upper [absolute; archived rational root bracket] actual=1.95453577219618476e-8 expected=1.9545357741019222e-08
+PASS p2.n512.root.width [absolute; archived rational root bracket] actual=3.86738980487372898e-8 expected=3.86738980556497e-08
+PASS p2.n512.root.B [absolute; archived rational root bracket] actual=1.95453577219618476e-8 expected=1.9545357741019222e-08
+PASS p3.n512.root.lower [absolute; archived rational root bracket] actual=-1.77754108490792882e-9 expected=-1.777541179248153e-09
+PASS p3.n512.root.upper [absolute; archived rational root bracket] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.root.width [absolute; archived rational root bracket] actual=4.54138715478576933e-9 expected=4.541387249106439e-09
+PASS p3.n512.root.B [absolute; archived rational root bracket] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p2.n64.root.lower [absolute; archived rational root bracket] actual=-1.08742145091065271e-5 expected=-1.0874214509083778e-05
+PASS p2.n64.root.upper [absolute; archived rational root bracket] actual=1.28242087565447277e-5 expected=1.282420875655658e-05
+PASS p2.n64.root.width [absolute; archived rational root bracket] actual=2.36984232656512565e-5 expected=2.3698423265640357e-05
+PASS p2.n64.root.B [absolute; archived rational root bracket] actual=1.28242087565447277e-5 expected=1.282420875655658e-05
+PASS p3.n64.root.lower [absolute; archived rational root bracket] actual=-7.19110334881943442e-6 expected=-7.191103348914682e-06
+PASS p3.n64.root.upper [absolute; archived rational root bracket] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.root.width [absolute; archived rational root bracket] actual=1.83656253201112480e-5 expected=1.8365625320205445e-05
+PASS p3.n64.root.B [absolute; archived rational root bracket] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p2.n128.root.lower [absolute; archived rational root bracket] actual=-1.24019027266025337e-6 expected=-1.240190272662657e-06
+PASS p2.n128.root.upper [absolute; archived rational root bracket] actual=1.35075026769173301e-6 expected=1.3507502676923325e-06
+PASS p2.n128.root.width [absolute; archived rational root bracket] actual=2.59094054035198638e-6 expected=2.5909405403549895e-06
+PASS p2.n128.root.B [absolute; archived rational root bracket] actual=1.35075026769173301e-6 expected=1.3507502676923325e-06
+PASS p3.n128.root.lower [absolute; archived rational root bracket] actual=-4.53082072081981437e-7 expected=-4.530820721297137e-07
+PASS p3.n128.root.upper [absolute; archived rational root bracket] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p3.n128.root.width [absolute; archived rational root bracket] actual=1.15715683835588474e-6 expected=1.1571568384034499e-06
+PASS p3.n128.root.B [absolute; archived rational root bracket] actual=7.04074766273903358e-7 expected=7.040747662737362e-07
+PASS p2.n256.root.lower [absolute; archived rational root bracket] actual=-1.52803991618365567e-7 expected=-1.528039915880966e-07
+PASS p2.n256.root.upper [absolute; archived rational root bracket] actual=1.59553161262152516e-7 expected=1.5955316126286704e-07
+PASS p2.n256.root.width [absolute; archived rational root bracket] actual=3.12357152880518083e-7 expected=3.123571528509637e-07
+PASS p2.n256.root.B [absolute; archived rational root bracket] actual=1.59553161262152516e-7 expected=1.5955316126286704e-07
+PASS p3.n256.root.lower [absolute; archived rational root bracket] actual=-2.83583596449944137e-8 expected=-2.835835972969529e-08
+PASS p3.n256.root.upper [absolute; archived rational root bracket] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p3.n256.root.width [absolute; archived rational root bracket] actual=7.25436915284792298e-8 expected=7.25436916131193e-08
+PASS p3.n256.root.B [absolute; archived rational root bracket] actual=4.41853318834848161e-8 expected=4.418533188342401e-08
+PASS p2.n32.root.lower [absolute; archived rational root bracket] actual=-1.14365095549985316e-4 expected=-0.00011436509554998797
+PASS p2.n32.root.upper [absolute; archived rational root bracket] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p2.n32.root.width [absolute; archived rational root bracket] actual=2.64146277104339896e-4 expected=0.00026414627710434266
+PASS p2.n32.root.B [absolute; archived rational root bracket] actual=1.49781181554354566e-4 expected=0.00014978118155435467
+PASS p3.n32.root.lower [absolute; archived rational root bracket] actual=-1.10415933490734072e-4 expected=-0.00011041593349081025
+PASS p3.n32.root.upper [absolute; archived rational root bracket] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p3.n32.root.width [absolute; archived rational root bracket] actual=2.77981263445155238e-4 expected=0.0002779812634452273
+PASS p3.n32.root.B [absolute; archived rational root bracket] actual=1.67565329954421152e-4 expected=0.00016756532995441706
+PASS p2.n512.root.lower [absolute; archived rational root bracket] actual=-1.91285403267754422e-8 expected=-1.9128540314630482e-08
+PASS p2.n512.root.upper [absolute; archived rational root bracket] actual=1.95453577219618476e-8 expected=1.9545357741019222e-08
+PASS p2.n512.root.width [absolute; archived rational root bracket] actual=3.86738980487372898e-8 expected=3.86738980556497e-08
+PASS p2.n512.root.B [absolute; archived rational root bracket] actual=1.95453577219618476e-8 expected=1.9545357741019222e-08
+PASS p3.n512.root.lower [absolute; archived rational root bracket] actual=-1.77754108490792882e-9 expected=-1.777541179248153e-09
+PASS p3.n512.root.upper [absolute; archived rational root bracket] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p3.n512.root.width [absolute; archived rational root bracket] actual=4.54138715478576933e-9 expected=4.541387249106439e-09
+PASS p3.n512.root.B [absolute; archived rational root bracket] actual=2.76384606987784051e-9 expected=2.7638460698582864e-09
+PASS p2.n64.root.lower [absolute; archived rational root bracket] actual=-1.08742145091065271e-5 expected=-1.0874214509083778e-05
+PASS p2.n64.root.upper [absolute; archived rational root bracket] actual=1.28242087565447277e-5 expected=1.282420875655658e-05
+PASS p2.n64.root.width [absolute; archived rational root bracket] actual=2.36984232656512565e-5 expected=2.3698423265640357e-05
+PASS p2.n64.root.B [absolute; archived rational root bracket] actual=1.28242087565447277e-5 expected=1.282420875655658e-05
+PASS p3.n64.root.lower [absolute; archived rational root bracket] actual=-7.19110334881943442e-6 expected=-7.191103348914682e-06
+PASS p3.n64.root.upper [absolute; archived rational root bracket] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS p3.n64.root.width [absolute; archived rational root bracket] actual=1.83656253201112480e-5 expected=1.8365625320205445e-05
+PASS p3.n64.root.B [absolute; archived rational root bracket] actual=1.11745219712918118e-5 expected=1.1174521971290762e-05
+PASS Delta_f [absolute; archived 1025 by 1025 midpoint range] actual=2.99730315490667198e-2 expected=0.02997303154906672
+PASS p2.n32.n [exact; Table 2] actual=3.20000000000000000e1 expected=32
+PASS p2.n32.E_star [sci; Table 2] actual=9.69e-5 expected=9.69e-5
+PASS p2.n32.B2.width [sci; Table 2] actual=2.64e-4 expected=2.64e-4
+PASS p2.n32.SD.width [sci; Table 2] actual=1.85e-4 expected=1.85e-4
+PASS p2.n32.ratio_B2_DS [fixed; Table 2] actual=1.4 expected=1.4
+PASS p2.n32.BNB_1e-06.width [sci; Table 2] actual=6.57e-6 expected=6.57e-6
+PASS p2.n32.BNB_1e-08.width [sci; Table 2] actual=6.54e-6 expected=6.54e-6
+PASS p2.n32.active_fit [exact; Table 2] actual=4.00000000000000000e0 expected=4
+PASS p2.n32.active_source [exact; Table 2] actual=1.20000000000000000e1 expected=12
+PASS p2.n64.n [exact; Table 2] actual=6.40000000000000000e1 expected=64
+PASS p2.n64.E_star [sci; Table 2] actual=4.56e-6 expected=4.56e-6
+PASS p2.n64.B2.width [sci; Table 2] actual=2.37e-5 expected=2.37e-5
+PASS p2.n64.SD.width [sci; Table 2] actual=8.56e-6 expected=8.56e-6
+PASS p2.n64.ratio_B2_DS [fixed; Table 2] actual=2.8 expected=2.8
+PASS p2.n64.BNB_1e-06.width [sci; Table 2] actual=1.38e-7 expected=1.38e-7
+PASS p2.n64.BNB_1e-08.width [sci; Table 2] actual=1.02e-7 expected=1.02e-7
+PASS p2.n64.active_fit [exact; Table 2] actual=6.00000000000000000e0 expected=6
+PASS p2.n64.active_source [exact; Table 2] actual=6.00000000000000000e0 expected=6
+PASS p2.n128.n [exact; Table 2] actual=1.28000000000000000e2 expected=128
+PASS p2.n128.E_star [sci; Table 2] actual=4.61e-7 expected=4.61e-7
+PASS p2.n128.B2.width [sci; Table 2] actual=2.59e-6 expected=2.59e-6
+PASS p2.n128.SD.width [sci; Table 2] actual=4.63e-7 expected=4.63e-7
+PASS p2.n128.ratio_B2_DS [fixed; Table 2] actual=5.6 expected=5.6
+PASS p2.n128.BNB_1e-06.width [sci; Table 2] actual=2.60e-8 expected=2.60e-8
+PASS p2.n128.BNB_1e-08.width [sci; Table 2] actual=1.90e-9 expected=1.90e-9
+PASS p2.n128.active_fit [exact; Table 2] actual=4.00000000000000000e0 expected=4
+PASS p2.n128.active_source [exact; Table 2] actual=4.00000000000000000e0 expected=4
+PASS p2.n256.n [exact; Table 2] actual=2.56000000000000000e2 expected=256
+PASS p2.n256.E_star [sci; Table 2] actual=2.07e-8 expected=2.07e-8
+PASS p2.n256.B2.width [sci; Table 2] actual=3.12e-7 expected=3.12e-7
+PASS p2.n256.SD.width [sci; Table 2] actual=3.12e-8 expected=3.12e-8
+PASS p2.n256.ratio_B2_DS [fixed; Table 2] actual=10.0 expected=10.0
+PASS p2.n256.BNB_1e-06.width [sci; Table 2] actual=2.50e-8 expected=2.50e-8
+PASS p2.n256.BNB_1e-08.width [sci; Table 2] actual=3.47e-10 expected=3.47e-10
+PASS p2.n256.active_fit [exact; Table 2] actual=5.00000000000000000e0 expected=5
+PASS p2.n256.active_source [exact; Table 2] actual=3.00000000000000000e0 expected=3
+PASS p2.n512.n [exact; Table 2] actual=5.12000000000000000e2 expected=512
+PASS p2.n512.E_star [sci; Table 2] actual=1.43e-9 expected=1.43e-9
+PASS p2.n512.B2.width [sci; Table 2] actual=3.87e-8 expected=3.87e-8
+PASS p2.n512.SD.width [sci; Table 2] actual=1.85e-9 expected=1.85e-9
+PASS p2.n512.ratio_B2_DS [fixed; Table 2] actual=20.9 expected=20.9
+PASS p2.n512.BNB_1e-06.width [sci; Table 2] actual=2.49e-8 expected=2.49e-8
+PASS p2.n512.BNB_1e-08.width [sci; Table 2] actual=3.19e-10 expected=3.19e-10
+PASS p2.n512.active_fit [exact; Table 2] actual=5.00000000000000000e0 expected=5
+PASS p2.n512.active_source [exact; Table 2] actual=2.00000000000000000e0 expected=2
+PASS p3.n32.n [exact; Table 2] actual=3.20000000000000000e1 expected=32
+PASS p3.n32.E_star [sci; Table 2] actual=1.55e-4 expected=1.55e-4
+PASS p3.n32.B2.width [sci; Table 2] actual=2.78e-4 expected=2.78e-4
+PASS p3.n32.SD.width [sci; Table 2] actual=1.32e-4 expected=1.32e-4
+PASS p3.n32.ratio_B2_DS [fixed; Table 2] actual=2.1 expected=2.1
+PASS p3.n32.BNB_1e-06.width [sci; Table 2] actual=6.57e-6 expected=6.57e-6
+PASS p3.n32.BNB_1e-08.width [sci; Table 2] actual=6.54e-6 expected=6.54e-6
+PASS p3.n32.active_fit [exact; Table 2] actual=4.00000000000000000e0 expected=4
+PASS p3.n32.active_source [exact; Table 2] actual=4.00000000000000000e0 expected=4
+PASS p3.n64.n [exact; Table 2] actual=6.40000000000000000e1 expected=64
+PASS p3.n64.E_star [sci; Table 2] actual=1.10e-5 expected=1.10e-5
+PASS p3.n64.B2.width [sci; Table 2] actual=1.84e-5 expected=1.84e-5
+PASS p3.n64.SD.width [sci; Table 2] actual=3.33e-6 expected=3.33e-6
+PASS p3.n64.ratio_B2_DS [fixed; Table 2] actual=5.5 expected=5.5
+PASS p3.n64.BNB_1e-06.width [sci; Table 2] actual=1.22e-7 expected=1.22e-7
+PASS p3.n64.BNB_1e-08.width [sci; Table 2] actual=1.03e-7 expected=1.03e-7
+PASS p3.n64.active_fit [exact; Table 2] actual=6.00000000000000000e0 expected=6
+PASS p3.n64.active_source [exact; Table 2] actual=3.00000000000000000e0 expected=3
+PASS p3.n128.n [exact; Table 2] actual=1.28000000000000000e2 expected=128
+PASS p3.n128.E_star [sci; Table 2] actual=6.42e-7 expected=6.42e-7
+PASS p3.n128.B2.width [sci; Table 2] actual=1.16e-6 expected=1.16e-6
+PASS p3.n128.SD.width [sci; Table 2] actual=1.18e-7 expected=1.18e-7
+PASS p3.n128.ratio_B2_DS [fixed; Table 2] actual=9.8 expected=9.8
+PASS p3.n128.BNB_1e-06.width [sci; Table 2] actual=2.28e-8 expected=2.28e-8
+PASS p3.n128.BNB_1e-08.width [sci; Table 2] actual=1.94e-9 expected=1.94e-9
+PASS p3.n128.active_fit [exact; Table 2] actual=4.00000000000000000e0 expected=4
+PASS p3.n128.active_source [exact; Table 2] actual=4.00000000000000000e0 expected=4
+PASS p3.n256.n [exact; Table 2] actual=2.56000000000000000e2 expected=256
+PASS p3.n256.E_star [sci; Table 2] actual=4.30e-8 expected=4.30e-8
+PASS p3.n256.B2.width [sci; Table 2] actual=7.25e-8 expected=7.25e-8
+PASS p3.n256.SD.width [sci; Table 2] actual=6.23e-9 expected=6.23e-9
+PASS p3.n256.ratio_B2_DS [fixed; Table 2] actual=11.6 expected=11.6
+PASS p3.n256.BNB_1e-06.width [sci; Table 2] actual=2.10e-8 expected=2.10e-8
+PASS p3.n256.BNB_1e-08.width [sci; Table 2] actual=5.03e-10 expected=5.03e-10
+PASS p3.n256.active_fit [exact; Table 2] actual=4.00000000000000000e0 expected=4
+PASS p3.n256.active_source [exact; Table 2] actual=2.00000000000000000e0 expected=2
+PASS p3.n512.n [exact; Table 2] actual=5.12000000000000000e2 expected=512
+PASS p3.n512.E_star [sci; Table 2] actual=2.65e-9 expected=2.65e-9
+PASS p3.n512.B2.width [sci; Table 2] actual=4.54e-9 expected=4.54e-9
+PASS p3.n512.SD.width [sci; Table 2] actual=3.80e-10 expected=3.80e-10
+PASS p3.n512.ratio_B2_DS [fixed; Table 2] actual=11.9 expected=11.9
+PASS p3.n512.BNB_1e-06.width [sci; Table 2] actual=2.10e-8 expected=2.10e-8
+PASS p3.n512.BNB_1e-08.width [sci; Table 2] actual=4.98e-10 expected=4.98e-10
+PASS p3.n512.active_fit [exact; Table 2] actual=4.00000000000000000e0 expected=4
+PASS p3.n512.active_source [exact; Table 2] actual=2.00000000000000000e0 expected=2
+PASS summary.B2.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.B2.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=0.00000000000000000e0 expected=0
+PASS summary.B2.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.00 expected=0.00
+PASS summary.B2.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.00 expected=0.00
+PASS summary.B2.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=2.26 expected=2.26
+PASS summary.B2.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.32 expected=1.32
+PASS summary.B2.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=9.00000000000000000e0 expected=9
+PASS summary.SD.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.SD.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.SD.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=85.97 expected=85.97
+PASS summary.SD.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=93.42 expected=93.42
+PASS summary.SD.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.93 expected=0.93
+PASS summary.SD.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.18 expected=1.18
+PASS summary.SD.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-02.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-02.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=2.00000000000000000e0 expected=2
+PASS summary.BNB_1e-02.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=-5490.83 expected=-5490.83
+PASS summary.BNB_1e-02.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=-92267.01 expected=-92267.01
+PASS summary.BNB_1e-02.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=185.07 expected=185.07
+PASS summary.BNB_1e-02.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=133.14 expected=133.14
+PASS summary.BNB_1e-02.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=2.00000000000000000e0 expected=2
+PASS summary.BNB_1e-02.DS_narrower_at_512 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=2.00000000000000000e0 expected=2
+PASS summary.BNBcapSD_1e-02.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-02.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-02.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=85.97 expected=85.97
+PASS summary.BNBcapSD_1e-02.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=93.42 expected=93.42
+PASS summary.BNBcapSD_1e-02.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.71 expected=0.71
+PASS summary.BNBcapSD_1e-02.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.18 expected=1.18
+PASS summary.BNBcapSD_1e-02.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-04.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-04.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=4.00000000000000000e0 expected=4
+PASS summary.BNB_1e-04.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=-67.69 expected=-67.69
+PASS summary.BNB_1e-04.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=-44305.23 expected=-44305.23
+PASS summary.BNB_1e-04.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=5.28 expected=5.28
+PASS summary.BNB_1e-04.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=3.03 expected=3.03
+PASS summary.BNB_1e-04.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=6.00000000000000000e0 expected=6
+PASS summary.BNB_1e-04.DS_narrower_at_512 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=2.00000000000000000e0 expected=2
+PASS summary.BNBcapSD_1e-04.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-04.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-04.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=91.28 expected=91.28
+PASS summary.BNBcapSD_1e-04.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=93.42 expected=93.42
+PASS summary.BNBcapSD_1e-04.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.17 expected=0.17
+PASS summary.BNBcapSD_1e-04.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.07 expected=1.07
+PASS summary.BNBcapSD_1e-04.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-06.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-06.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=9.00000000000000000e0 expected=9
+PASS summary.BNB_1e-06.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=97.57 expected=97.57
+PASS summary.BNB_1e-06.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=-163.64 expected=-163.64
+PASS summary.BNB_1e-06.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.062 expected=0.062
+PASS summary.BNB_1e-06.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.02 expected=1.02
+PASS summary.BNB_1e-06.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=9.00000000000000000e0 expected=9
+PASS summary.BNB_1e-06.DS_narrower_at_512 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=2.00000000000000000e0 expected=2
+PASS summary.BNBcapSD_1e-06.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-06.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-06.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=97.57 expected=97.57
+PASS summary.BNBcapSD_1e-06.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=93.42 expected=93.42
+PASS summary.BNBcapSD_1e-06.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.062 expected=0.062
+PASS summary.BNBcapSD_1e-06.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.02 expected=1.02
+PASS summary.BNBcapSD_1e-06.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-08.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-08.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-08.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=99.37 expected=99.37
+PASS summary.BNB_1e-08.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=94.11 expected=94.11
+PASS summary.BNB_1e-08.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.020 expected=0.020
+PASS summary.BNB_1e-08.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.01 expected=1.01
+PASS summary.BNB_1e-08.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-08.DS_narrower_at_512 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e0 expected=1
+PASS summary.BNBcapSD_1e-08.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-08.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-08.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=99.37 expected=99.37
+PASS summary.BNBcapSD_1e-08.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=95.40 expected=95.40
+PASS summary.BNBcapSD_1e-08.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.020 expected=0.020
+PASS summary.BNBcapSD_1e-08.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.01 expected=1.01
+PASS summary.BNBcapSD_1e-08.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-12.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-12.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-12.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=99.90 expected=99.90
+PASS summary.BNB_1e-12.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=99.97 expected=99.97
+PASS summary.BNB_1e-12.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.003 expected=0.003
+PASS summary.BNB_1e-12.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.00 expected=1.00
+PASS summary.BNB_1e-12.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNB_1e-12.DS_narrower_at_512 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=0.00000000000000000e0 expected=0
+PASS summary.BNBcapSD_1e-12.coverage [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-12.narrower_than_B2 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS summary.BNBcapSD_1e-12.median_dw_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=99.90 expected=99.90
+PASS summary.BNBcapSD_1e-12.median_dw512_pct [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=99.97 expected=99.97
+PASS summary.BNBcapSD_1e-12.median_w_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=0.003 expected=0.003
+PASS summary.BNBcapSD_1e-12.median_B_over_E [fixed; Online Resource 1: B&B and hybrid enclosure table] actual=1.00 expected=1.00
+PASS summary.BNBcapSD_1e-12.B_over_E_le_10 [exact; Online Resource 1: B&B and hybrid enclosure table] actual=1.00000000000000000e1 expected=10
+PASS status.1e-02.both_converged [exact; Online Resource 1: B&B termination table] actual=1.00000000000000000e1 expected=10
+PASS status.1e-02.capped [exact; Online Resource 1: B&B termination table] actual=0.00000000000000000e0 expected=0
+PASS status.1e-02.refined [exact; Online Resource 1: B&B termination table] actual=4.00000000000000000e0 expected=4
+PASS status.1e-02.max_boxes [exact; Online Resource 1: B&B termination table] actual=5.24288000000000000e5 expected=524288
+PASS status.1e-04.both_converged [exact; Online Resource 1: B&B termination table] actual=1.00000000000000000e1 expected=10
+PASS status.1e-04.capped [exact; Online Resource 1: B&B termination table] actual=0.00000000000000000e0 expected=0
+PASS status.1e-04.refined [exact; Online Resource 1: B&B termination table] actual=1.00000000000000000e1 expected=10
+PASS status.1e-04.max_boxes [exact; Online Resource 1: B&B termination table] actual=5.24296000000000000e5 expected=524296
+PASS status.1e-06.both_converged [exact; Online Resource 1: B&B termination table] actual=1.00000000000000000e1 expected=10
+PASS status.1e-06.capped [exact; Online Resource 1: B&B termination table] actual=0.00000000000000000e0 expected=0
+PASS status.1e-06.refined [exact; Online Resource 1: B&B termination table] actual=1.00000000000000000e1 expected=10
+PASS status.1e-06.max_boxes [exact; Online Resource 1: B&B termination table] actual=5.24392000000000000e5 expected=524392
+PASS status.1e-08.both_converged [exact; Online Resource 1: B&B termination table] actual=1.00000000000000000e1 expected=10
+PASS status.1e-08.capped [exact; Online Resource 1: B&B termination table] actual=0.00000000000000000e0 expected=0
+PASS status.1e-08.refined [exact; Online Resource 1: B&B termination table] actual=1.00000000000000000e1 expected=10
+PASS status.1e-08.max_boxes [exact; Online Resource 1: B&B termination table] actual=5.24484000000000000e5 expected=524484
+PASS status.1e-12.both_converged [exact; Online Resource 1: B&B termination table] actual=0.00000000000000000e0 expected=0
+PASS status.1e-12.capped [exact; Online Resource 1: B&B termination table] actual=1.00000000000000000e1 expected=10
+PASS status.1e-12.refined [exact; Online Resource 1: B&B termination table] actual=1.00000000000000000e1 expected=10
+DOCUMENTED status.1e-12.max_boxes [exact; Online Resource 1: B&B termination table] actual=2.33214400000000000e6 expected=2332140 reason=The same four additional children increase the maximum total box count
+PASS p2.rate_DS.n64 [fixed; Numerical example or leading screened endpoint formula] actual=4.43 expected=4.43
+PASS p2.rate_DS.n128 [fixed; Numerical example or leading screened endpoint formula] actual=4.21 expected=4.21
+PASS p2.rate_DS.n256 [fixed; Numerical example or leading screened endpoint formula] actual=3.89 expected=3.89
+PASS p2.rate_DS.n512 [fixed; Numerical example or leading screened endpoint formula] actual=4.07 expected=4.07
+PASS p2.rate_B2.n64 [fixed; Numerical example or leading screened endpoint formula] actual=3.48 expected=3.48
+PASS p2.rate_B2.n128 [fixed; Numerical example or leading screened endpoint formula] actual=3.19 expected=3.19
+PASS p2.rate_B2.n256 [fixed; Numerical example or leading screened endpoint formula] actual=3.05 expected=3.05
+PASS p2.rate_B2.n512 [fixed; Numerical example or leading screened endpoint formula] actual=3.01 expected=3.01
+PASS p2.E_rate_min [fixed; Numerical example or leading screened endpoint formula] actual=3.30 expected=3.30
+PASS p2.E_rate_max [fixed; Numerical example or leading screened endpoint formula] actual=4.47 expected=4.47
+PASS summary.SD.median_dw_pct [fixed; Numerical example or leading screened endpoint formula] actual=86.0 expected=86.0
+PASS summary.SD.median_dw512_pct [fixed; Numerical example or leading screened endpoint formula] actual=93.4 expected=93.4
+PASS summary.B2.median_B_over_E [fixed; Numerical example or leading screened endpoint formula] actual=1.32 expected=1.32
+PASS summary.SD.median_B_over_E [fixed; Numerical example or leading screened endpoint formula] actual=1.18 expected=1.18
+PASS p2.n512.B2.B_over_E [fixed; Numerical example or leading screened endpoint formula] actual=13.6 expected=13.6
+PASS p2.n512.SD.B_over_E [fixed; Numerical example or leading screened endpoint formula] actual=1.59 expected=1.59
+PASS Delta_f [fixed; Numerical example or leading screened endpoint formula] actual=0.030 expected=0.030
+PASS source.S [fixed; Numerical example or leading screened endpoint formula] actual=9514 expected=9514
+PASS p3.n512.scaled_DS_lower [fixed; Numerical example or leading screened endpoint formula] actual=163.8 expected=163.8
+PASS p3.n512.scaled_DS_upper [fixed; Numerical example or leading screened endpoint formula] actual=189.9 expected=189.9
+PASS source.leading_lower [fixed; Numerical example or leading screened endpoint formula] actual=165.2 expected=165.2
+PASS source.leading_upper [fixed; Numerical example or leading screened endpoint formula] actual=189.9 expected=189.9
+PASS configurations [exact; Numerical example or root comparison] actual=1.00000000000000000e1 expected=10
+PASS p2.n512.N [exact; Numerical example or root comparison] actual=2.62144000000000000e5 expected=262144
+PASS p3.B_equal_count [exact; Numerical example or root comparison] actual=5.00000000000000000e0 expected=5
+PASS p2.max_boxes_beyond_6_8 [exact; Numerical example or root comparison] actual=3.16000000000000000e2 expected=316
+PASS p2.min_boxes_beyond_6_8 [exact; Numerical example or root comparison] actual=1.04000000000000000e2 expected=104
+PASS root_equals_B2 [exact; Numerical example or root comparison] actual=1.00000000000000000e1 expected=10
+PASS DS_vs_root_win [exact; Numerical example or root comparison] actual=1.00000000000000000e1 expected=10
+PASS B_vs_root_win [exact; Numerical example or root comparison] actual=4.00000000000000000e0 expected=4
+PASS B_vs_root_tie [exact; Numerical example or root comparison] actual=6.00000000000000000e0 expected=6
+PASS reference_converged [exact; Numerical example or root comparison] actual=1.00000000000000000e1 expected=10
+PASS max_retained_union_bound [le; Numerical example: at most 16 cells] actual=1.60000000000000000e1 expected=16
+PASS status.1e-12.max_boxes [sci; Numerical example: maximum boxes] actual=2.33e6 expected=2.33e6
+PASS p2.n512.BNB_1e-06.width [sci; Numerical example: width plateau] actual=2.5e-8 expected=2.5e-8
+PASS p2.n512.ref_width [le; Numerical example: reference width] actual=2.70793949284130674e-14 expected=2.8e-14
+PASS p2.n512.e_lower [out_lower; Numerical example: outward displayed interval] actual=1.43410000000000004e-9 expected=1.4341e-9
+PASS p2.n512.e_upper [out_upper; Numerical example: outward displayed interval] actual=1.43420000000000007e-9 expected=1.4342e-9
+PASS p2.n512.B2.lower [out_lower; Numerical example: outward displayed interval] actual=-1.91299999999999999e-8 expected=-19.13e-9
+PASS p2.n512.B2.upper [out_upper; Numerical example: outward displayed interval] actual=1.95499999999999997e-8 expected=19.55e-9
+PASS p2.n512.SD.lower [out_lower; Numerical example: outward displayed interval] actual=4.33400000000000023e-10 expected=0.4334e-9
+PASS p2.n512.SD.upper [out_upper; Numerical example: outward displayed interval] actual=2.28590000000000014e-9 expected=2.2859e-9
+PASS summary.B2.median_w_over_Df [sci; Online Resource 1: enclosure comparison summary] actual=6.25e-5 expected=6.25e-05
+PASS summary.SD.median_w_over_Df [sci; Online Resource 1: enclosure comparison summary] actual=9.69e-6 expected=9.69e-06
+PASS summary.BNB_1e-06.median_w_over_Df [sci; Online Resource 1: enclosure comparison summary] actual=8.50e-7 expected=8.50e-07
+PASS summary.BNBcapSD_1e-06.median_w_over_Df [sci; Online Resource 1: enclosure comparison summary] actual=8.14e-7 expected=8.14e-07
+PASS summary.BNB_1e-08.median_w_over_Df [sci; Online Resource 1: enclosure comparison summary] actual=6.40e-8 expected=6.40e-08
+PASS summary.BNBcapSD_1e-08.median_w_over_Df [sci; Online Resource 1: enclosure comparison summary] actual=6.40e-8 expected=6.40e-08
+PASS summary.BNB_1e-12.median_w_over_Df [sci; Online Resource 1: enclosure comparison summary] actual=5.33e-8 expected=5.33e-08
+PASS summary.BNBcapSD_1e-12.median_w_over_Df [sci; Online Resource 1: enclosure comparison summary] actual=5.33e-8 expected=5.33e-08
+PASS source.modes [exact; Source definition] actual=1.80000000000000000e1 expected=18
+PASS source.kappa [exact; Source definition] actual=2.50000000000000014e-2 expected=0.025
+PASS source.time [exact; Source definition] actual=1.19999999999999996e-1 expected=0.12
+PASS source.mean [exact; Source definition] actual=5.00000000000000000e-1 expected=0.5
+PASS source.a [exact; Source definition] actual=-1.00000000000000000e0 expected=-1
+PASS source.mobility [exact; Source definition] actual=1.00000000000000000e0 expected=1
+PASS source.amplitude [exact; Source definition] actual=1.00000000000000002e-3 expected=0.001
+PASS source.zx [exact; Source definition] actual=4.00000000000000022e-1 expected=0.4
+PASS source.zy [exact; Source definition] actual=4.28571428571428548e-1 expected=0.42857142857142855
+PASS source.rx_lower_over_L [exact; Source definition] actual=-4.00000000000000022e-1 expected=-0.4
+PASS source.rx_upper_over_L [exact; Source definition] actual=5.99999999999999978e-1 expected=0.6
+PASS source.ry_lower_over_L [exact; Source definition] actual=-4.28571428571428548e-1 expected=-0.42857142857142855
+PASS source.ry_upper_over_L [exact; Source definition] actual=5.71428571428571397e-1 expected=0.5714285714285714
+PASS source.mode1.m [exact; Online Resource 1: modal spectrum table] actual=1.00000000000000000e0 expected=1
+PASS source.mode1.n [exact; Online Resource 1: modal spectrum table] actual=0.00000000000000000e0 expected=0
+PASS source.mode1.w [exact; Online Resource 1: modal spectrum table] actual=8.00000000000000044e-1 expected=0.8
+PASS source.mode2.m [exact; Online Resource 1: modal spectrum table] actual=0.00000000000000000e0 expected=0
+PASS source.mode2.n [exact; Online Resource 1: modal spectrum table] actual=1.00000000000000000e0 expected=1
+PASS source.mode2.w [exact; Online Resource 1: modal spectrum table] actual=6.99999999999999956e-1 expected=0.7
+PASS source.mode3.m [exact; Online Resource 1: modal spectrum table] actual=3.00000000000000000e0 expected=3
+PASS source.mode3.n [exact; Online Resource 1: modal spectrum table] actual=3.00000000000000000e0 expected=3
+PASS source.mode3.w [exact; Online Resource 1: modal spectrum table] actual=6.50000000000000022e-1 expected=0.65
+PASS source.mode4.m [exact; Online Resource 1: modal spectrum table] actual=3.00000000000000000e0 expected=3
+PASS source.mode4.n [exact; Online Resource 1: modal spectrum table] actual=-3.00000000000000000e0 expected=-3
+PASS source.mode4.w [exact; Online Resource 1: modal spectrum table] actual=5.50000000000000044e-1 expected=0.55
+PASS source.mode5.m [exact; Online Resource 1: modal spectrum table] actual=4.00000000000000000e0 expected=4
+PASS source.mode5.n [exact; Online Resource 1: modal spectrum table] actual=1.00000000000000000e0 expected=1
+PASS source.mode5.w [exact; Online Resource 1: modal spectrum table] actual=8.00000000000000044e-1 expected=0.8
+PASS source.mode6.m [exact; Online Resource 1: modal spectrum table] actual=1.00000000000000000e0 expected=1
+PASS source.mode6.n [exact; Online Resource 1: modal spectrum table] actual=4.00000000000000000e0 expected=4
+PASS source.mode6.w [exact; Online Resource 1: modal spectrum table] actual=6.99999999999999956e-1 expected=0.7
+PASS source.mode7.m [exact; Online Resource 1: modal spectrum table] actual=4.00000000000000000e0 expected=4
+PASS source.mode7.n [exact; Online Resource 1: modal spectrum table] actual=-1.00000000000000000e0 expected=-1
+PASS source.mode7.w [exact; Online Resource 1: modal spectrum table] actual=5.00000000000000000e-1 expected=0.5
+PASS source.mode8.m [exact; Online Resource 1: modal spectrum table] actual=1.00000000000000000e0 expected=1
+PASS source.mode8.n [exact; Online Resource 1: modal spectrum table] actual=-4.00000000000000000e0 expected=-4
+PASS source.mode8.w [exact; Online Resource 1: modal spectrum table] actual=4.00000000000000022e-1 expected=0.4
+PASS source.mode9.m [exact; Online Resource 1: modal spectrum table] actual=2.00000000000000000e0 expected=2
+PASS source.mode9.n [exact; Online Resource 1: modal spectrum table] actual=4.00000000000000000e0 expected=4
+PASS source.mode9.w [exact; Online Resource 1: modal spectrum table] actual=5.99999999999999978e-1 expected=0.6
+PASS source.mode10.m [exact; Online Resource 1: modal spectrum table] actual=4.00000000000000000e0 expected=4
+PASS source.mode10.n [exact; Online Resource 1: modal spectrum table] actual=2.00000000000000000e0 expected=2
+PASS source.mode10.w [exact; Online Resource 1: modal spectrum table] actual=4.50000000000000011e-1 expected=0.45
+PASS source.mode11.m [exact; Online Resource 1: modal spectrum table] actual=5.00000000000000000e0 expected=5
+PASS source.mode11.n [exact; Online Resource 1: modal spectrum table] actual=0.00000000000000000e0 expected=0
+PASS source.mode11.w [exact; Online Resource 1: modal spectrum table] actual=3.49999999999999978e-1 expected=0.35
+PASS source.mode12.m [exact; Online Resource 1: modal spectrum table] actual=0.00000000000000000e0 expected=0
+PASS source.mode12.n [exact; Online Resource 1: modal spectrum table] actual=5.00000000000000000e0 expected=5
+PASS source.mode12.w [exact; Online Resource 1: modal spectrum table] actual=2.99999999999999989e-1 expected=0.3
+PASS source.mode13.m [exact; Online Resource 1: modal spectrum table] actual=5.00000000000000000e0 expected=5
+PASS source.mode13.n [exact; Online Resource 1: modal spectrum table] actual=3.00000000000000000e0 expected=3
+PASS source.mode13.w [exact; Online Resource 1: modal spectrum table] actual=2.50000000000000000e-1 expected=0.25
+PASS source.mode14.m [exact; Online Resource 1: modal spectrum table] actual=3.00000000000000000e0 expected=3
+PASS source.mode14.n [exact; Online Resource 1: modal spectrum table] actual=5.00000000000000000e0 expected=5
+PASS source.mode14.w [exact; Online Resource 1: modal spectrum table] actual=2.00000000000000011e-1 expected=0.2
+PASS source.mode15.m [exact; Online Resource 1: modal spectrum table] actual=6.00000000000000000e0 expected=6
+PASS source.mode15.n [exact; Online Resource 1: modal spectrum table] actual=-2.00000000000000000e0 expected=-2
+PASS source.mode15.w [exact; Online Resource 1: modal spectrum table] actual=2.00000000000000011e-1 expected=0.2
+PASS source.mode16.m [exact; Online Resource 1: modal spectrum table] actual=2.00000000000000000e0 expected=2
+PASS source.mode16.n [exact; Online Resource 1: modal spectrum table] actual=6.00000000000000000e0 expected=6
+PASS source.mode16.w [exact; Online Resource 1: modal spectrum table] actual=1.79999999999999993e-1 expected=0.18
+PASS source.mode17.m [exact; Online Resource 1: modal spectrum table] actual=7.00000000000000000e0 expected=7
+PASS source.mode17.n [exact; Online Resource 1: modal spectrum table] actual=1.00000000000000000e0 expected=1
+PASS source.mode17.w [exact; Online Resource 1: modal spectrum table] actual=2.00000000000000011e-1 expected=0.2
+PASS source.mode18.m [exact; Online Resource 1: modal spectrum table] actual=1.00000000000000000e0 expected=1
+PASS source.mode18.n [exact; Online Resource 1: modal spectrum table] actual=7.00000000000000000e0 expected=7
+PASS source.mode18.w [exact; Online Resource 1: modal spectrum table] actual=1.49999999999999994e-1 expected=0.15
+PASS hybrid_vs_root_all.1e-02 [exact; Online Resource 1: B&B root bracket] actual=1.00000000000000000e1 expected=10
+PASS hybrid_vs_root_all.1e-04 [exact; Online Resource 1: B&B root bracket] actual=1.00000000000000000e1 expected=10
+PASS hybrid_vs_root_all.1e-06 [exact; Online Resource 1: B&B root bracket] actual=1.00000000000000000e1 expected=10
+PASS hybrid_vs_root_all.1e-08 [exact; Online Resource 1: B&B root bracket] actual=1.00000000000000000e1 expected=10
+PASS hybrid_vs_root_all.1e-12 [exact; Online Resource 1: B&B root bracket] actual=1.00000000000000000e1 expected=10
+PASS hand.j0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.x0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.y0 [exact; Hand example and full arithmetic] actual=4.90000000000000000e1 expected=49.0
+PASS hand.j1 [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.x1 [exact; Hand example and full arithmetic] actual=1.00000000000000006e-1 expected=0.1
+PASS hand.y1 [exact; Hand example and full arithmetic] actual=5.00000000000000000e1 expected=50.0
+PASS hand.j2 [exact; Hand example and full arithmetic] actual=2.00000000000000000e0 expected=2.0
+PASS hand.x2 [exact; Hand example and full arithmetic] actual=2.00000000000000011e-1 expected=0.2
+PASS hand.y2 [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.j3 [exact; Hand example and full arithmetic] actual=3.00000000000000000e0 expected=3.0
+PASS hand.x3 [exact; Hand example and full arithmetic] actual=2.99999999999999989e-1 expected=0.3
+PASS hand.y3 [exact; Hand example and full arithmetic] actual=4.00000000000000000e0 expected=4.0
+PASS hand.j4 [exact; Hand example and full arithmetic] actual=4.00000000000000000e0 expected=4.0
+PASS hand.x4 [exact; Hand example and full arithmetic] actual=4.00000000000000022e-1 expected=0.4
+PASS hand.y4 [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.j5 [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.x5 [exact; Hand example and full arithmetic] actual=5.00000000000000000e-1 expected=0.5
+PASS hand.y5 [exact; Hand example and full arithmetic] actual=5.40000000000000000e1 expected=54.0
+PASS hand.j6 [exact; Hand example and full arithmetic] actual=6.00000000000000000e0 expected=6.0
+PASS hand.x6 [exact; Hand example and full arithmetic] actual=5.99999999999999978e-1 expected=0.6
+PASS hand.y6 [exact; Hand example and full arithmetic] actual=1.75000000000000000e2 expected=175.0
+PASS hand.j7 [exact; Hand example and full arithmetic] actual=7.00000000000000000e0 expected=7.0
+PASS hand.x7 [exact; Hand example and full arithmetic] actual=6.99999999999999956e-1 expected=0.7
+PASS hand.y7 [exact; Hand example and full arithmetic] actual=3.92000000000000000e2 expected=392.0
+PASS hand.j8 [exact; Hand example and full arithmetic] actual=8.00000000000000000e0 expected=8.0
+PASS hand.x8 [exact; Hand example and full arithmetic] actual=8.00000000000000044e-1 expected=0.8
+PASS hand.y8 [exact; Hand example and full arithmetic] actual=7.29000000000000000e2 expected=729.0
+PASS hand.j9 [exact; Hand example and full arithmetic] actual=9.00000000000000000e0 expected=9.0
+PASS hand.x9 [exact; Hand example and full arithmetic] actual=9.00000000000000022e-1 expected=0.9
+PASS hand.y9 [exact; Hand example and full arithmetic] actual=1.21000000000000000e3 expected=1210.0
+PASS hand.j10 [exact; Hand example and full arithmetic] actual=1.00000000000000000e1 expected=10.0
+PASS hand.x10 [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.y10 [exact; Hand example and full arithmetic] actual=1.85900000000000000e3 expected=1859.0
+PASS hand.n [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.h [exact; Hand example and full arithmetic] actual=2.00000000000000011e-1 expected=0.2
+PASS hand.M3 [exact; Hand example and full arithmetic] actual=2.40000000000000000e4 expected=24000.0
+PASS hand.epsilon [exact; Hand example and full arithmetic] actual=4.00000000000000000e0 expected=4.0
+PASS hand.nodal_bound [exact; Hand example and full arithmetic] actual=1.25000000000000000e-1 expected=0.125
+PASS hand.x_fit [exact; Hand example and full arithmetic] actual=4.00000000000000022e-1 expected=0.4
+PASS hand.x_source [exact; Hand example and full arithmetic] actual=3.49999999999999978e-1 expected=0.35
+PASS hand.x_sample [exact; Hand example and full arithmetic] actual=2.99999999999999989e-1 expected=0.3
+PASS hand.U_P [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.U_f [exact; Hand example and full arithmetic] actual=4.00000000000000000e0 expected=4.0
+PASS hand.cell1.yl [exact; Hand example and full arithmetic] actual=4.90000000000000000e1 expected=49.0
+PASS hand.cell1.ym [exact; Hand example and full arithmetic] actual=5.00000000000000000e1 expected=50.0
+PASS hand.cell1.yr [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.cell1.c [exact; Hand example and full arithmetic] actual=-4.80000000000000000e1 expected=-48.0
+PASS hand.cell1.R [exact; Hand example and full arithmetic] actual=1.00000000000000000e2 expected=100.0
+PASS hand.cell1.L [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.cell1.L_minus_R [exact; Hand example and full arithmetic] actual=-7.30000000000000000e1 expected=-73.0
+PASS hand.cell1.in_P [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.in_f [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.cell1.lo [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.hi [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.a [exact; Hand example and full arithmetic] actual=-1.60000000000000000e1 expected=-16.0
+PASS hand.cell1.b [exact; Hand example and full arithmetic] actual=4.00000000000000000e0 expected=4.0
+PASS hand.cell1.twice_yl [exact; Hand example and full arithmetic] actual=9.80000000000000000e1 expected=98.0
+PASS hand.cell1.four_ym [exact; Hand example and full arithmetic] actual=2.00000000000000000e2 expected=200.0
+PASS hand.cell1.twice_yr [exact; Hand example and full arithmetic] actual=5.40000000000000000e1 expected=54.0
+PASS hand.cell1.twice_abs_c [exact; Hand example and full arithmetic] actual=9.60000000000000000e1 expected=96.0
+PASS hand.cell1.quarter_c [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.a0 [exact; Hand example and full arithmetic] actual=-2.80000000000000000e1 expected=-28.0
+PASS hand.cell1.b0 [exact; Hand example and full arithmetic] actual=4.00000000000000000e0 expected=4.0
+PASS hand.cell1.gamma0 [exact; Hand example and full arithmetic] actual=4.00000000000000000e0 expected=4.0
+PASS hand.cell1.L_minus_gamma0 [exact; Hand example and full arithmetic] actual=2.30000000000000000e1 expected=23.0
+PASS hand.cell1.in_f0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.fit0 [exact; Hand example and full arithmetic] actual=4.90000000000000000e1 expected=49.0
+PASS hand.cell1.fit1 [exact; Hand example and full arithmetic] actual=-2.20000000000000000e1 expected=-22.0
+PASS hand.cell1.fit2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.recovery0 [exact; Hand example and full arithmetic] actual=4.90000000000000000e1 expected=49.0
+PASS hand.cell1.recovery1 [exact; Hand example and full arithmetic] actual=2.60000000000000000e1 expected=26.0
+PASS hand.cell1.recovery2 [exact; Hand example and full arithmetic] actual=-4.80000000000000000e1 expected=-48.0
+PASS hand.cell1.defect0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.defect1 [exact; Hand example and full arithmetic] actual=-4.80000000000000000e1 expected=-48.0
+PASS hand.cell1.defect2 [exact; Hand example and full arithmetic] actual=4.80000000000000000e1 expected=48.0
+PASS hand.cell1.level0.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.level0.1 [exact; Hand example and full arithmetic] actual=-2.40000000000000000e1 expected=-24.0
+PASS hand.cell1.level0.2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.level1.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.level1.1 [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.level1.2 [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.level1.3 [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.level1.4 [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.level1.5 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.level2.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell1.level2.1 [exact; Hand example and full arithmetic] actual=-6.00000000000000000e0 expected=-6.0
+PASS hand.cell1.level2.2 [exact; Hand example and full arithmetic] actual=-9.00000000000000000e0 expected=-9.0
+PASS hand.cell1.level2.3 [exact; Hand example and full arithmetic] actual=-9.00000000000000000e0 expected=-9.0
+PASS hand.cell1.level2.4 [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.level2.5 [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.level2.6 [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.level2.7 [exact; Hand example and full arithmetic] actual=-1.20000000000000000e1 expected=-12.0
+PASS hand.cell1.level2.8 [exact; Hand example and full arithmetic] actual=-9.00000000000000000e0 expected=-9.0
+PASS hand.cell1.level2.9 [exact; Hand example and full arithmetic] actual=-9.00000000000000000e0 expected=-9.0
+PASS hand.cell1.level2.10 [exact; Hand example and full arithmetic] actual=-6.00000000000000000e0 expected=-6.0
+PASS hand.cell1.level2.11 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell2.yl [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.cell2.ym [exact; Hand example and full arithmetic] actual=4.00000000000000000e0 expected=4.0
+PASS hand.cell2.yr [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.cell2.c [exact; Hand example and full arithmetic] actual=4.80000000000000000e1 expected=48.0
+PASS hand.cell2.R [exact; Hand example and full arithmetic] actual=1.00000000000000000e2 expected=100.0
+PASS hand.cell2.L [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.cell2.L_minus_R [exact; Hand example and full arithmetic] actual=-9.50000000000000000e1 expected=-95.0
+PASS hand.cell2.in_P [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.cell2.in_f [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.cell2.lo [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell2.hi [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.a [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.cell2.b [exact; Hand example and full arithmetic] actual=1.60000000000000000e1 expected=16.0
+PASS hand.cell2.twice_yl [exact; Hand example and full arithmetic] actual=5.40000000000000000e1 expected=54.0
+PASS hand.cell2.four_ym [exact; Hand example and full arithmetic] actual=1.60000000000000000e1 expected=16.0
+PASS hand.cell2.twice_yr [exact; Hand example and full arithmetic] actual=1.00000000000000000e1 expected=10.0
+PASS hand.cell2.twice_abs_c [exact; Hand example and full arithmetic] actual=9.60000000000000000e1 expected=96.0
+PASS hand.cell2.quarter_c [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.a0 [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.cell2.b0 [exact; Hand example and full arithmetic] actual=2.80000000000000000e1 expected=28.0
+PASS hand.cell2.gamma0 [exact; Hand example and full arithmetic] actual=2.80000000000000000e1 expected=28.0
+PASS hand.cell2.L_minus_gamma0 [exact; Hand example and full arithmetic] actual=-2.30000000000000000e1 expected=-23.0
+PASS hand.cell2.in_f0 [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.cell2.fit0 [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.cell2.fit1 [exact; Hand example and full arithmetic] actual=-2.20000000000000000e1 expected=-22.0
+PASS hand.cell2.fit2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell2.recovery0 [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.cell2.recovery1 [exact; Hand example and full arithmetic] actual=-7.00000000000000000e1 expected=-70.0
+PASS hand.cell2.recovery2 [exact; Hand example and full arithmetic] actual=4.80000000000000000e1 expected=48.0
+PASS hand.cell2.defect0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell2.defect1 [exact; Hand example and full arithmetic] actual=4.80000000000000000e1 expected=48.0
+PASS hand.cell2.defect2 [exact; Hand example and full arithmetic] actual=-4.80000000000000000e1 expected=-48.0
+PASS hand.cell2.level0.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell2.level0.1 [exact; Hand example and full arithmetic] actual=2.40000000000000000e1 expected=24.0
+PASS hand.cell2.level0.2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell2.level1.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell2.level1.1 [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.level1.2 [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.level1.3 [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.level1.4 [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.level1.5 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell2.level2.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell2.level2.1 [exact; Hand example and full arithmetic] actual=6.00000000000000000e0 expected=6.0
+PASS hand.cell2.level2.2 [exact; Hand example and full arithmetic] actual=9.00000000000000000e0 expected=9.0
+PASS hand.cell2.level2.3 [exact; Hand example and full arithmetic] actual=9.00000000000000000e0 expected=9.0
+PASS hand.cell2.level2.4 [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.level2.5 [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.level2.6 [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.level2.7 [exact; Hand example and full arithmetic] actual=1.20000000000000000e1 expected=12.0
+PASS hand.cell2.level2.8 [exact; Hand example and full arithmetic] actual=9.00000000000000000e0 expected=9.0
+PASS hand.cell2.level2.9 [exact; Hand example and full arithmetic] actual=9.00000000000000000e0 expected=9.0
+PASS hand.cell2.level2.10 [exact; Hand example and full arithmetic] actual=6.00000000000000000e0 expected=6.0
+PASS hand.cell2.level2.11 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell3.yl [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.cell3.ym [exact; Hand example and full arithmetic] actual=5.40000000000000000e1 expected=54.0
+PASS hand.cell3.yr [exact; Hand example and full arithmetic] actual=1.75000000000000000e2 expected=175.0
+PASS hand.cell3.c [exact; Hand example and full arithmetic] actual=1.44000000000000000e2 expected=144.0
+PASS hand.cell3.R [exact; Hand example and full arithmetic] actual=2.92000000000000000e2 expected=292.0
+PASS hand.cell3.L [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.cell3.L_minus_R [exact; Hand example and full arithmetic] actual=-2.87000000000000000e2 expected=-287.0
+PASS hand.cell3.in_P [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.cell3.in_f [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.cell3.lo [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell3.hi [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.a [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.cell3.b [exact; Hand example and full arithmetic] actual=4.00000000000000000e1 expected=40.0
+PASS hand.cell3.twice_yl [exact; Hand example and full arithmetic] actual=1.00000000000000000e1 expected=10.0
+PASS hand.cell3.four_ym [exact; Hand example and full arithmetic] actual=2.16000000000000000e2 expected=216.0
+PASS hand.cell3.twice_yr [exact; Hand example and full arithmetic] actual=3.50000000000000000e2 expected=350.0
+PASS hand.cell3.twice_abs_c [exact; Hand example and full arithmetic] actual=2.88000000000000000e2 expected=288.0
+PASS hand.cell3.quarter_c [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.a0 [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.cell3.b0 [exact; Hand example and full arithmetic] actual=7.60000000000000000e1 expected=76.0
+PASS hand.cell3.gamma0 [exact; Hand example and full arithmetic] actual=7.60000000000000000e1 expected=76.0
+PASS hand.cell3.L_minus_gamma0 [exact; Hand example and full arithmetic] actual=-7.10000000000000000e1 expected=-71.0
+PASS hand.cell3.in_f0 [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.cell3.fit0 [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.cell3.fit1 [exact; Hand example and full arithmetic] actual=1.70000000000000000e2 expected=170.0
+PASS hand.cell3.fit2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell3.recovery0 [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.cell3.recovery1 [exact; Hand example and full arithmetic] actual=2.60000000000000000e1 expected=26.0
+PASS hand.cell3.recovery2 [exact; Hand example and full arithmetic] actual=1.44000000000000000e2 expected=144.0
+PASS hand.cell3.defect0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell3.defect1 [exact; Hand example and full arithmetic] actual=1.44000000000000000e2 expected=144.0
+PASS hand.cell3.defect2 [exact; Hand example and full arithmetic] actual=-1.44000000000000000e2 expected=-144.0
+PASS hand.cell3.level0.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell3.level0.1 [exact; Hand example and full arithmetic] actual=7.20000000000000000e1 expected=72.0
+PASS hand.cell3.level0.2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell3.level1.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell3.level1.1 [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.level1.2 [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.level1.3 [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.level1.4 [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.level1.5 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell3.level2.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell3.level2.1 [exact; Hand example and full arithmetic] actual=1.80000000000000000e1 expected=18.0
+PASS hand.cell3.level2.2 [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.cell3.level2.3 [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.cell3.level2.4 [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.level2.5 [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.level2.6 [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.level2.7 [exact; Hand example and full arithmetic] actual=3.60000000000000000e1 expected=36.0
+PASS hand.cell3.level2.8 [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.cell3.level2.9 [exact; Hand example and full arithmetic] actual=2.70000000000000000e1 expected=27.0
+PASS hand.cell3.level2.10 [exact; Hand example and full arithmetic] actual=1.80000000000000000e1 expected=18.0
+PASS hand.cell3.level2.11 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.yl [exact; Hand example and full arithmetic] actual=1.75000000000000000e2 expected=175.0
+PASS hand.cell4.ym [exact; Hand example and full arithmetic] actual=3.92000000000000000e2 expected=392.0
+PASS hand.cell4.yr [exact; Hand example and full arithmetic] actual=7.29000000000000000e2 expected=729.0
+PASS hand.cell4.c [exact; Hand example and full arithmetic] actual=2.40000000000000000e2 expected=240.0
+PASS hand.cell4.R [exact; Hand example and full arithmetic] actual=4.84000000000000000e2 expected=484.0
+PASS hand.cell4.L [exact; Hand example and full arithmetic] actual=1.75000000000000000e2 expected=175.0
+PASS hand.cell4.L_minus_R [exact; Hand example and full arithmetic] actual=-3.09000000000000000e2 expected=-309.0
+PASS hand.cell4.in_P [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.in_f [exact; Hand example and full arithmetic] actual=1.00000000000000000e0 expected=1.0
+PASS hand.cell4.lo [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.hi [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.a [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.cell4.b [exact; Hand example and full arithmetic] actual=6.40000000000000000e1 expected=64.0
+PASS hand.cell4.twice_yl [exact; Hand example and full arithmetic] actual=3.50000000000000000e2 expected=350.0
+PASS hand.cell4.four_ym [exact; Hand example and full arithmetic] actual=1.56800000000000000e3 expected=1568.0
+PASS hand.cell4.twice_yr [exact; Hand example and full arithmetic] actual=1.45800000000000000e3 expected=1458.0
+PASS hand.cell4.twice_abs_c [exact; Hand example and full arithmetic] actual=4.80000000000000000e2 expected=480.0
+PASS hand.cell4.quarter_c [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.a0 [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.cell4.b0 [exact; Hand example and full arithmetic] actual=1.24000000000000000e2 expected=124.0
+PASS hand.cell4.gamma0 [exact; Hand example and full arithmetic] actual=1.24000000000000000e2 expected=124.0
+PASS hand.cell4.L_minus_gamma0 [exact; Hand example and full arithmetic] actual=5.10000000000000000e1 expected=51.0
+PASS hand.cell4.in_f0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.fit0 [exact; Hand example and full arithmetic] actual=1.75000000000000000e2 expected=175.0
+PASS hand.cell4.fit1 [exact; Hand example and full arithmetic] actual=5.54000000000000000e2 expected=554.0
+PASS hand.cell4.fit2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.recovery0 [exact; Hand example and full arithmetic] actual=1.75000000000000000e2 expected=175.0
+PASS hand.cell4.recovery1 [exact; Hand example and full arithmetic] actual=3.14000000000000000e2 expected=314.0
+PASS hand.cell4.recovery2 [exact; Hand example and full arithmetic] actual=2.40000000000000000e2 expected=240.0
+PASS hand.cell4.defect0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.defect1 [exact; Hand example and full arithmetic] actual=2.40000000000000000e2 expected=240.0
+PASS hand.cell4.defect2 [exact; Hand example and full arithmetic] actual=-2.40000000000000000e2 expected=-240.0
+PASS hand.cell4.level0.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.level0.1 [exact; Hand example and full arithmetic] actual=1.20000000000000000e2 expected=120.0
+PASS hand.cell4.level0.2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.level1.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.level1.1 [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.level1.2 [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.level1.3 [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.level1.4 [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.level1.5 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.level2.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell4.level2.1 [exact; Hand example and full arithmetic] actual=3.00000000000000000e1 expected=30.0
+PASS hand.cell4.level2.2 [exact; Hand example and full arithmetic] actual=4.50000000000000000e1 expected=45.0
+PASS hand.cell4.level2.3 [exact; Hand example and full arithmetic] actual=4.50000000000000000e1 expected=45.0
+PASS hand.cell4.level2.4 [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.level2.5 [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.level2.6 [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.level2.7 [exact; Hand example and full arithmetic] actual=6.00000000000000000e1 expected=60.0
+PASS hand.cell4.level2.8 [exact; Hand example and full arithmetic] actual=4.50000000000000000e1 expected=45.0
+PASS hand.cell4.level2.9 [exact; Hand example and full arithmetic] actual=4.50000000000000000e1 expected=45.0
+PASS hand.cell4.level2.10 [exact; Hand example and full arithmetic] actual=3.00000000000000000e1 expected=30.0
+PASS hand.cell4.level2.11 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.yl [exact; Hand example and full arithmetic] actual=7.29000000000000000e2 expected=729.0
+PASS hand.cell5.ym [exact; Hand example and full arithmetic] actual=1.21000000000000000e3 expected=1210.0
+PASS hand.cell5.yr [exact; Hand example and full arithmetic] actual=1.85900000000000000e3 expected=1859.0
+PASS hand.cell5.c [exact; Hand example and full arithmetic] actual=3.36000000000000000e2 expected=336.0
+PASS hand.cell5.R [exact; Hand example and full arithmetic] actual=6.76000000000000000e2 expected=676.0
+PASS hand.cell5.L [exact; Hand example and full arithmetic] actual=7.29000000000000000e2 expected=729.0
+PASS hand.cell5.L_minus_R [exact; Hand example and full arithmetic] actual=5.30000000000000000e1 expected=53.0
+PASS hand.cell5.in_P [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.in_f [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.lo [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.hi [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.a [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.cell5.b [exact; Hand example and full arithmetic] actual=8.80000000000000000e1 expected=88.0
+PASS hand.cell5.twice_yl [exact; Hand example and full arithmetic] actual=1.45800000000000000e3 expected=1458.0
+PASS hand.cell5.four_ym [exact; Hand example and full arithmetic] actual=4.84000000000000000e3 expected=4840.0
+PASS hand.cell5.twice_yr [exact; Hand example and full arithmetic] actual=3.71800000000000000e3 expected=3718.0
+PASS hand.cell5.twice_abs_c [exact; Hand example and full arithmetic] actual=6.72000000000000000e2 expected=672.0
+PASS hand.cell5.quarter_c [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.a0 [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.cell5.b0 [exact; Hand example and full arithmetic] actual=1.72000000000000000e2 expected=172.0
+PASS hand.cell5.gamma0 [exact; Hand example and full arithmetic] actual=1.72000000000000000e2 expected=172.0
+PASS hand.cell5.L_minus_gamma0 [exact; Hand example and full arithmetic] actual=5.57000000000000000e2 expected=557.0
+PASS hand.cell5.in_f0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.fit0 [exact; Hand example and full arithmetic] actual=7.29000000000000000e2 expected=729.0
+PASS hand.cell5.fit1 [exact; Hand example and full arithmetic] actual=1.13000000000000000e3 expected=1130.0
+PASS hand.cell5.fit2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.recovery0 [exact; Hand example and full arithmetic] actual=7.29000000000000000e2 expected=729.0
+PASS hand.cell5.recovery1 [exact; Hand example and full arithmetic] actual=7.94000000000000000e2 expected=794.0
+PASS hand.cell5.recovery2 [exact; Hand example and full arithmetic] actual=3.36000000000000000e2 expected=336.0
+PASS hand.cell5.defect0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.defect1 [exact; Hand example and full arithmetic] actual=3.36000000000000000e2 expected=336.0
+PASS hand.cell5.defect2 [exact; Hand example and full arithmetic] actual=-3.36000000000000000e2 expected=-336.0
+PASS hand.cell5.level0.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.level0.1 [exact; Hand example and full arithmetic] actual=1.68000000000000000e2 expected=168.0
+PASS hand.cell5.level0.2 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.level1.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.level1.1 [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.level1.2 [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.level1.3 [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.level1.4 [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.level1.5 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.level2.0 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.cell5.level2.1 [exact; Hand example and full arithmetic] actual=4.20000000000000000e1 expected=42.0
+PASS hand.cell5.level2.2 [exact; Hand example and full arithmetic] actual=6.30000000000000000e1 expected=63.0
+PASS hand.cell5.level2.3 [exact; Hand example and full arithmetic] actual=6.30000000000000000e1 expected=63.0
+PASS hand.cell5.level2.4 [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.level2.5 [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.level2.6 [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.level2.7 [exact; Hand example and full arithmetic] actual=8.40000000000000000e1 expected=84.0
+PASS hand.cell5.level2.8 [exact; Hand example and full arithmetic] actual=6.30000000000000000e1 expected=63.0
+PASS hand.cell5.level2.9 [exact; Hand example and full arithmetic] actual=6.30000000000000000e1 expected=63.0
+PASS hand.cell5.level2.10 [exact; Hand example and full arithmetic] actual=4.20000000000000000e1 expected=42.0
+PASS hand.cell5.level2.11 [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.active_fit [exact; Hand example and full arithmetic] actual=2.00000000000000000e0 expected=2.0
+PASS hand.active_source [exact; Hand example and full arithmetic] actual=4.00000000000000000e0 expected=4.0
+PASS hand.active_source0 [exact; Hand example and full arithmetic] actual=2.00000000000000000e0 expected=2.0
+PASS hand.B2.lower [exact; Hand example and full arithmetic] actual=-1.60000000000000000e1 expected=-16.0
+PASS hand.B2.upper [exact; Hand example and full arithmetic] actual=8.80000000000000000e1 expected=88.0
+PASS hand.B2.width [exact; Hand example and full arithmetic] actual=1.04000000000000000e2 expected=104.0
+PASS hand.B2.B [exact; Hand example and full arithmetic] actual=8.80000000000000000e1 expected=88.0
+PASS hand.DS.lower [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.DS.upper [exact; Hand example and full arithmetic] actual=6.40000000000000000e1 expected=64.0
+PASS hand.DS.width [exact; Hand example and full arithmetic] actual=6.80000000000000000e1 expected=68.0
+PASS hand.DS.B [exact; Hand example and full arithmetic] actual=6.40000000000000000e1 expected=64.0
+PASS hand.DS0.lower [exact; Hand example and full arithmetic] actual=-4.00000000000000000e0 expected=-4.0
+PASS hand.DS0.upper [exact; Hand example and full arithmetic] actual=4.00000000000000000e1 expected=40.0
+PASS hand.DS0.width [exact; Hand example and full arithmetic] actual=4.40000000000000000e1 expected=44.0
+PASS hand.m_P [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.m_f [exact; Hand example and full arithmetic] actual=0.00000000000000000e0 expected=0.0
+PASS hand.error [exact; Hand example and full arithmetic] actual=5.00000000000000000e0 expected=5.0
+PASS hand.reduction [exact; Hand example and full arithmetic] actual=3.46153846153846145e-1 expected=0.34615384615384615
+PASS hand.reduction_percent [exact; Hand example and full arithmetic] actual=3.46153846153846132e1 expected=34.61538461538461
+PASS hand.source_power0 [exact; Hand example and full arithmetic] actual=4.90000000000000000e1 expected=49.0
+PASS hand.source_power1 [exact; Hand example and full arithmetic] actual=2.10000000000000000e2 expected=210.0
+PASS hand.source_power2 [exact; Hand example and full arithmetic] actual=-2.40000000000000000e3 expected=-2400.0
+PASS hand.source_power3 [exact; Hand example and full arithmetic] actual=4.00000000000000000e3 expected=4000.0
+PASS hand.reduction_percent [fixed; Hand example: printed percent] actual=35 expected=35
+MAX_ENDPOINT_DIFFERENCE B2 9.52471608528515645e-17
+MAX_ENDPOINT_DIFFERENCE BNB_1e-02 1.83094641878489561e-17
+MAX_ENDPOINT_DIFFERENCE BNB_1e-04 1.91361683443691533e-17
+MAX_ENDPOINT_DIFFERENCE BNB_1e-06 1.78080206830744103e-17
+MAX_ENDPOINT_DIFFERENCE BNB_1e-08 1.77538105744501351e-17
+MAX_ENDPOINT_DIFFERENCE BNB_1e-12 1.76996004658258599e-17
+MAX_ENDPOINT_DIFFERENCE BNBcapSD_1e-02 1.83094641878489561e-17
+MAX_ENDPOINT_DIFFERENCE BNBcapSD_1e-04 1.91361683443691533e-17
+MAX_ENDPOINT_DIFFERENCE BNBcapSD_1e-06 1.78080206830744103e-17
+MAX_ENDPOINT_DIFFERENCE BNBcapSD_1e-08 1.77538105744501351e-17
+MAX_ENDPOINT_DIFFERENCE BNBcapSD_1e-12 1.76996004658258599e-17
+MAX_ENDPOINT_DIFFERENCE SD 5.54840461769456894e-17
+MAX_ENDPOINT_DIFFERENCE reference 4.47233396150270579e-18
+MAX_ENDPOINT_DIFFERENCE root 9.52471608528515645e-17
+ABSOLUTE_TOLERANCE 8.88178419700125232e-16
+SUMMARY PASS=1682 DOCUMENTED=2 FAIL=0 SKIP=0

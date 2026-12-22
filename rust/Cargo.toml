@@ -1,0 +1,9 @@
+[package]
+name = "localized-double-screening"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Numerical reproduction of localized Double Screening bounds"
+
+[profile.release]
+codegen-units = 1
