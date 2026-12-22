@@ -1,0 +1,2 @@
+source,Af_numerical_reference,physical_unit,axis_points,reference_kind,certified_continuous_range,reference_std_NOT_USED,coarse_to_fine_change_percent,scale_file,source_sha256,display_field_scale,applied_display_conversion,shared_across_routes_meshes_degrees_methods
+spinodal,0.02997303154906672,atomic fraction (dimensionless),1025,stored sampled midpoint peak-to-peak range,False,0.004120332937876748,0.009275444033650672,snapshots/scales/scale_spinodal.json,0efe78af670727b4ce12e6903c49e61ca9917e9ad012d8db7e41cb6b3b86a923,1.0,False,True
