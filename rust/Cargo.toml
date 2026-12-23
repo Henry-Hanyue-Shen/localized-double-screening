@@ -2,7 +2,7 @@
 name = "localized-double-screening"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
+license-file = "LICENSE"
 description = "Numerical reproduction of localized Double Screening bounds"
 
 [profile.release]

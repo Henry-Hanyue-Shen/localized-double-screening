@@ -30,4 +30,4 @@ cargo build --release
 
 See `rust/README.md` for the command behind each table and figure.
 
-The code is released under the MIT license.
+The code is released under the MIT + NO CLAUDE License (MITNC-1.0).
